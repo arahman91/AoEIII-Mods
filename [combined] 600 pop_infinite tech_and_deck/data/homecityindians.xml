@@ -1179,6 +1179,15 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
+      <name>DEHCSufiAllies2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>YPHCMercsTigerClaw3</prereqtech>
+      <age>3</age>
+      <displayunitcount>25</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
       <name>YPHCMercsWarElephant1</name>
       <maxcount>-1</maxcount>
       <level>40</level>
@@ -1219,6 +1228,15 @@
       <prereqtech>-1</prereqtech>
       <age>2</age>
       <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCMercsCircassians</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
@@ -1856,11 +1874,13 @@
       <tech x="5.1" y="3">YPHCMercsTigerClaw1</tech>
       <tech x="5.1" y="5">YPHCMercsTigerClaw2</tech>
       <tech x="5.1" y="7">YPHCMercsTigerClaw3</tech>
+      <tech x="5.1" y="7">DEHCSufiAllies2</tech>
       <tech x="3.5" y="1">YPHCAtonementIndians</tech>
       <tech x="5.9" y="3">DEHCShipMercWarDhowsIndians</tech>
       <tech x="5.9" y="3">YPHCMercsJatLancer1</tech>
       <tech x="5.9" y="7">YPHCMercsWarElephant1</tech>
       <tech x="6.7" y="4">YPHCMercsArsonist1</tech>
+      <tech x="6.7" y="4">DEHCMercsCircassians</tech>
       <tech x="6.7" y="5">YPHCMercsIndianArmy</tech>
       <tech x="3.5" y="6">YPHCMercenaryLoyaltyIndians</tech>
       <tech x="7.5" y="2">YPHCWokouIndians1</tech>
@@ -1885,11 +1905,13 @@
       <tech x="5.1" y="3">YPHCMercsTigerClaw1</tech>
       <tech x="5.1" y="5">YPHCMercsTigerClaw2</tech>
       <tech x="5.1" y="7">YPHCMercsTigerClaw3</tech>
+      <tech x="5.1" y="7">DEHCSufiAllies2</tech>
       <tech x="3.5" y="1">YPHCAtonementIndians</tech>
       <tech x="5.9" y="3">DEHCShipMercWarDhowsIndians</tech>
       <tech x="5.9" y="3">YPHCMercsJatLancer1</tech>
       <tech x="5.9" y="7">YPHCMercsWarElephant1</tech>
       <tech x="6.7" y="4">YPHCMercsArsonist1</tech>
+      <tech x="6.7" y="4">DEHCMercsCircassians</tech>
       <tech x="6.7" y="5">YPHCMercsIndianArmy</tech>
       <tech x="3.5" y="6">YPHCMercenaryLoyaltyIndians</tech>
       <tech x="7.5" y="2">YPHCWokouIndians1</tech>

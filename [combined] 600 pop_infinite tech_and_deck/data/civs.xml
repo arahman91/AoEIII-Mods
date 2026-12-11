@@ -2885,7 +2885,7 @@
     <regicidestartingunit>deRegent</regicidestartingunit>
     <randomstartingunits>0</randomstartingunits>
     <homecityfilename>homecityxpiroquois.xml</homecityfilename>
-    <homecityflagtexture>objects\flags\teamcolor_flag</homecityflagtexture>
+    <homecityflagtexture>objects\flags\iroquois</homecityflagtexture>
     <homecityflagforceteamcolor>1</homecityflagforceteamcolor>
     <homecityflagiconwpf>resources/images/icons/flags/Flag_Iroquois.png</homecityflagiconwpf>
     <homecitypreviewwpf>resources/images/icons/history/histories/h_pc_iroquois.png</homecitypreviewwpf>
@@ -3170,7 +3170,7 @@
     <regicidestartingunit>deRegent</regicidestartingunit>
     <randomstartingunits>0</randomstartingunits>
     <homecityfilename>homecityxpsioux.xml</homecityfilename>
-    <homecityflagtexture>objects\flags\teamcolor_flag</homecityflagtexture>
+    <homecityflagtexture>objects\flags\sioux</homecityflagtexture>
     <homecityflagforceteamcolor>1</homecityflagforceteamcolor>
     <homecityflagiconwpf>resources/images/icons/flags/Flag_Sioux.png</homecityflagiconwpf>
     <homecitypreviewwpf>resources/images/icons/history/histories/h_pc_sioux.png</homecitypreviewwpf>
@@ -9963,6 +9963,8 @@
       <age4>1.00</age4>
     </empirewarsageuprates>
     <regicidestartingunit>deRegent</regicidestartingunit>
+    <independencestartingunit>Pilgrim</independencestartingunit>
+    <independencestartingunit>deEmbassyTravois</independencestartingunit>
     <randomstartingunits>0</randomstartingunits>
     <partisans>1</partisans>
     <homecityfilename>homecityamericans.xml</homecityfilename>

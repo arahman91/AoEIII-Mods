@@ -627,6 +627,12 @@
       <age>1</age>
     </card>
     <card>
+      <name>HCNativeCombat</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <age>1</age>
+    </card>
+    <card>
       <name>HCXPShipTradingPostTravois</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1672,6 +1678,7 @@
     <obtainabletechs>
       <tech x="0.0" y="1.0">HCNativeLore</tech>
       <tech x="0.0" y="2.0">HCNativeTreaties</tech>
+      <tech x="0.0" y="3.0">HCNativeCombat</tech>
       <tech x="0.0" y="4.0">HCXPShipTradingPostTravois</tech>
       <tech x="0.7" y="5.0">HCAdvancedTradingPost</tech>
       <tech x="1.05" y="4.0">YPHCNativeIncorporation</tech>
@@ -1703,6 +1710,7 @@
     <activetechs>
       <tech x="0.0" y="1.0">HCNativeLore</tech>
       <tech x="0.0" y="2.0">HCNativeTreaties</tech>
+      <tech x="0.0" y="3.0">HCNativeCombat</tech>
       <tech x="0.0" y="4.0">HCXPShipTradingPostTravois</tech>
       <tech x="0.7" y="5.0">HCAdvancedTradingPost</tech>
       <tech x="1.05" y="4.0">YPHCNativeIncorporation</tech>

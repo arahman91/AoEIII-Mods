@@ -1240,11 +1240,12 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCXPFurTrade</name>
+      <name>DEHCFurTradeLakota</name>
       <maxcount>1</maxcount>
       <level>40</level>
       <prereqtech>-1</prereqtech>
-      <age>0</age>
+      <age>1</age>
+      <displayunitcount>10</displayunitcount>
     </card>
     <card>
       <name>DEHCNorthAmericaTrade</name>
@@ -1417,7 +1418,7 @@
         <card dbid="2428">HCSpiceTradeTeam</card>
         <card dbid="3076">HCXPSiouxYanktonSupport</card>
         <card dbid="10166">DEHCNorthAmericaTrade</card>
-        <card dbid="3504">HCXPFurTrade</card>
+        <card dbid="11954">DEHCFurTradeLakota</card>
         <card dbid="10167">DEHCMedicineWheels</card>
       </cards>
     </deck>
@@ -1445,7 +1446,7 @@
         <card dbid="2428">HCSpiceTradeTeam</card>
         <card dbid="3076">HCXPSiouxYanktonSupport</card>
         <card dbid="10166">DEHCNorthAmericaTrade</card>
-        <card dbid="3504">HCXPFurTrade</card>
+        <card dbid="11954">DEHCFurTradeLakota</card>
         <card dbid="10167">DEHCMedicineWheels</card>
         <card dbid="1847">HCNativeWarriors</card>
         <card dbid="3059">HCXPBlackArrow</card>
@@ -1778,7 +1779,7 @@
       <tech x="7.0" y="1.0">deHCSilversmithNative</tech>
       <tech x="7.0" y="1.0">DEHCNorthAmericaTrade</tech>
       <tech x="7.0" y="1.0">DEHCMedicineWheels</tech>
-      <tech x="7.0" y="1.0">HCXPFurTrade</tech>
+      <tech x="7.0" y="1.0">DEHCFurTradeLakota</tech>
       <tech x="7.0" y="1.0">HCRumDistilleryTeam</tech>
     </obtainabletechs>
     <activetechs>
@@ -1805,7 +1806,7 @@
       <tech x="7.0" y="1.0">deHCSilversmithNative</tech>
       <tech x="7.0" y="1.0">DEHCNorthAmericaTrade</tech>
       <tech x="7.0" y="1.0">DEHCMedicineWheels</tech>
-      <tech x="7.0" y="1.0">HCXPFurTrade</tech>
+      <tech x="7.0" y="1.0">DEHCFurTradeLakota</tech>
       <tech x="7.0" y="1.0">HCRumDistilleryTeam</tech>
     </activetechs>
     <validunits>

@@ -53,7 +53,7 @@
     </card>
     <card>
       <name>DEHCShipSettlersOttoman2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>DEHCShipSettlersOttomanRepeat</prereqtech>
       <age>1</age>
@@ -62,7 +62,7 @@
     </card>
     <card>
       <name>DEHCShipSettlersOttoman1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -80,7 +80,7 @@
     </card>
     <card>
       <name>HCShipFoodCrates2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipFoodCrates1</prereqtech>
       <age>1</age>
@@ -89,7 +89,7 @@
     </card>
     <card>
       <name>HCShipFoodCrates3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipFoodCrates2</prereqtech>
       <age>1</age>
@@ -107,7 +107,7 @@
     </card>
     <card>
       <name>HCShipWoodCrates2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipWoodCrates1</prereqtech>
       <age>1</age>
@@ -116,7 +116,7 @@
     </card>
     <card>
       <name>HCShipWoodCrates3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipwoodCrates2</prereqtech>
       <age>1</age>
@@ -125,7 +125,7 @@
     </card>
     <card>
       <name>HCShipWoodCrates4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipWoodCrates3</prereqtech>
       <age>2</age>
@@ -143,7 +143,7 @@
     </card>
     <card>
       <name>HCShipCoinCrates2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipCoinCrates1</prereqtech>
       <age>1</age>
@@ -152,7 +152,7 @@
     </card>
     <card>
       <name>HCTeamCoinCrates1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCoinCrates2</prereqtech>
       <age>2</age>
@@ -161,7 +161,7 @@
     </card>
     <card>
       <name>HCTeamCoinCrates2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCTeamCoinCrates1</prereqtech>
       <age>3</age>
@@ -170,7 +170,7 @@
     </card>
     <card>
       <name>HCShipCoinCrates3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCoinCrates2</prereqtech>
       <age>1</age>
@@ -179,7 +179,7 @@
     </card>
     <card>
       <name>HCShipCoinCrates4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCoinCrates3</prereqtech>
       <age>2</age>
@@ -188,7 +188,7 @@
     </card>
     <card>
       <name>HCSilkRoadTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipCoinCrates3</prereqtech>
       <age>0</age>
@@ -204,7 +204,7 @@
     </card>
     <card>
       <name>HCShipSheep2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipSheep1</prereqtech>
       <age>2</age>
@@ -213,7 +213,7 @@
     </card>
     <card>
       <name>HCShipSheep3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipSheep2</prereqtech>
       <age>2</age>
@@ -222,7 +222,7 @@
     </card>
     <card>
       <name>HCShipCows</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipSheep1</prereqtech>
       <age>1</age>
@@ -231,7 +231,7 @@
     </card>
     <card>
       <name>HCShipCoveredWagons2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCoveredWagons</prereqtech>
       <age>3</age>
@@ -240,7 +240,7 @@
     </card>
     <card>
       <name>HCShipSurgeons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -248,7 +248,7 @@
     </card>
     <card>
       <name>HCXPShipSurgeons2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipSurgeons</prereqtech>
       <age>1</age>
@@ -257,21 +257,21 @@
     </card>
     <card>
       <name>HCXPMasterSurgeons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCXPShipSurgeons2</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCExplorerOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCShipBalloons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -285,7 +285,7 @@
     </card>
     <card>
       <name>DEHCShipAzaps1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -293,7 +293,7 @@
     </card>
     <card>
       <name>DEHCShiAzaps2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -301,7 +301,7 @@
     </card>
     <card>
       <name>DEHCShiAzaps3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
@@ -309,7 +309,7 @@
     </card>
     <card>
       <name>HCShipJanissaries1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -318,7 +318,7 @@
     </card>
     <card>
       <name>HCShipJanissaries2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipJanissaries1</prereqtech>
       <age>2</age>
@@ -327,7 +327,7 @@
     </card>
     <card>
       <name>HCShipJanissaries3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipJanissaries2</prereqtech>
       <age>3</age>
@@ -336,7 +336,7 @@
     </card>
     <card>
       <name>HCShipJanissaries4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipJanissaries3</prereqtech>
       <age>2</age>
@@ -353,7 +353,7 @@
     </card>
     <card>
       <name>DEHCShipNizamFusiliers1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -369,28 +369,28 @@
     </card>
     <card>
       <name>HCJanissaryCombatOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCJanissaryCost</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCJanissaryCombatOttoman</prereqtech>
       <age>3</age>
     </card>
     <card>
       <name>DEHCHeavyInfHitpointsOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <bindtotech>DEHCHeavyInfHitpointsOttoman</bindtotech>
       <age>3</age>
     </card>
     <card>
       <name>DEHCShipDelis1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -399,7 +399,7 @@
     </card>
     <card>
       <name>DEHCShipDelis2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>DEHCShipDelis1</prereqtech>
       <age>2</age>
@@ -408,7 +408,7 @@
     </card>
     <card>
       <name>DEHCShipDelis3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>DEHCShipDelis2</prereqtech>
       <age>3</age>
@@ -417,7 +417,7 @@
     </card>
     <card>
       <name>DEHCShipDelis4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>DEHCShipDelis3</prereqtech>
       <age>2</age>
@@ -426,7 +426,7 @@
     </card>
     <card>
       <name>DEHCShipDelis5</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>DEHCShipDelis4</prereqtech>
       <age>3</age>
@@ -453,7 +453,7 @@
     </card>
     <card>
       <name>HCShipSpahis3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipSpahis2</prereqtech>
       <age>2</age>
@@ -462,7 +462,7 @@
     </card>
     <card>
       <name>HCShipSpahis4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipSpahis3</prereqtech>
       <age>3</age>
@@ -471,7 +471,7 @@
     </card>
     <card>
       <name>HCShipSpahisTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCShipSpahis4</prereqtech>
       <age>3</age>
@@ -480,7 +480,7 @@
     </card>
     <card>
       <name>HCShipCavArchers1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -489,7 +489,7 @@
     </card>
     <card>
       <name>HCShipCavArchers2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipCavArchers1</prereqtech>
       <age>3</age>
@@ -498,7 +498,7 @@
     </card>
     <card>
       <name>HCShipCavArchers3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCavArchers2</prereqtech>
       <age>3</age>
@@ -507,21 +507,21 @@
     </card>
     <card>
       <name>HCXPIrregulars</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCCavalryCombatOttoman</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>DEHCFlightArchery</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCCavalryCombatOttoman</prereqtech>
       <age>3</age>
     </card>
     <card>
       <name>HCCavalryCombatOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipCavArchers3</prereqtech>
       <age>2</age>
@@ -529,7 +529,7 @@
     </card>
     <card>
       <name>HCShipAbusGuns1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -538,7 +538,7 @@
     </card>
     <card>
       <name>HCShipAbusGuns2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipAbusGuns1</prereqtech>
       <age>3</age>
@@ -547,7 +547,7 @@
     </card>
     <card>
       <name>HCShipAbusGuns3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCLightArtilleryHitpointsOttoman</prereqtech>
       <age>3</age>
@@ -556,7 +556,7 @@
     </card>
     <card>
       <name>DEHCShipHumbaracis1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -573,7 +573,7 @@
     </card>
     <card>
       <name>HCLightArtilleryHitpointsOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -598,7 +598,7 @@
     </card>
     <card>
       <name>HCShipFalconets3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipFalconets2</prereqtech>
       <age>2</age>
@@ -607,7 +607,7 @@
     </card>
     <card>
       <name>HCShipFalconets4</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipFalconets3</prereqtech>
       <age>3</age>
@@ -616,7 +616,7 @@
     </card>
     <card>
       <name>HCAdvancedArtillery</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -633,7 +633,7 @@
     </card>
     <card>
       <name>HCShipMortars2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipMortars1</prereqtech>
       <age>3</age>
@@ -642,7 +642,7 @@
     </card>
     <card>
       <name>HCXPShipMortarsTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCShipMortars2</prereqtech>
       <age>3</age>
@@ -660,7 +660,7 @@
     </card>
     <card>
       <name>HCShipGreatBombards2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipGreatBombards1</prereqtech>
       <age>3</age>
@@ -669,7 +669,7 @@
     </card>
     <card>
       <name>HCShipArtilleryDivision</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipGreatBombards2</prereqtech>
       <age>3</age>
@@ -678,7 +678,7 @@
     </card>
     <card>
       <name>HCXPShipHorseArtillery1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
@@ -687,70 +687,70 @@
     </card>
     <card>
       <name>HCArtilleryCombatOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCNativeLore</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCCheapTradingPostTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCNativeTreaties</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCNativeLore</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCNativeWarriors</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCNativeTreaties</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCAdvancedTradingPost</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCNativeWarriors</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>DEHCColonialMilitiaOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCFrontierDefenses</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCPioneers</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCFrontierDefenses</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCImprovedBuildings</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCPioneers</prereqtech>
       <age>3</age>
     </card>
     <card>
       <name>HCBastionsTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCImprovedBuildings</prereqtech>
       <age>2</age>
@@ -773,7 +773,7 @@
     </card>
     <card>
       <name>HCFrontierDefenses2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCAdvancedArsenal</prereqtech>
       <age>2</age>
@@ -781,7 +781,7 @@
     </card>
     <card>
       <name>HCUnlockFort</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -789,14 +789,14 @@
     </card>
     <card>
       <name>DEHCExtensiveFortificationsEuropean</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCUnlockFort</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCXPUnlockFort2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>DEHCExtensiveFortificationsEuropean</prereqtech>
       <age>3</age>
@@ -804,14 +804,14 @@
     </card>
     <card>
       <name>DEHCFencingSchoolOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCRidingSchool</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -819,7 +819,7 @@
     </card>
     <card>
       <name>HCEngineeringSchool</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -840,14 +840,14 @@
     </card>
     <card>
       <name>HCMosqueConstruction</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCAdvancedMill</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -855,7 +855,7 @@
     </card>
     <card>
       <name>HCAdvancedMarket</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -863,7 +863,7 @@
     </card>
     <card>
       <name>HCAdvancedPlantations</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -871,14 +871,14 @@
     </card>
     <card>
       <name>HCAdvancedDock</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCUnlockFactory</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
@@ -886,7 +886,7 @@
     </card>
     <card>
       <name>HCRobberBarons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCUnlockFactory</prereqtech>
       <age>3</age>
@@ -901,14 +901,14 @@
     </card>
     <card>
       <name>DEHCYildizAgents</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>DEHCShipSpies1Ottoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -917,7 +917,7 @@
     </card>
     <card>
       <name>DEHCShipSpies2Ottoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>DEHCShipSpies1Ottoman</prereqtech>
       <age>2</age>
@@ -926,133 +926,133 @@
     </card>
     <card>
       <name>HCFishMarket</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCRenderingPlant</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCFishMarket</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCSchooners</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCFishMarket</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCSawmills</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCExoticHardwoods</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCSawmills</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCIronmongerTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCSilversmith</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCIronmongerTeam</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCRoyalMint</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCSilversmith</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCXPCapitalism</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCRoyalMint</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCXPSublimePorte</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCXPCapitalism</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCSustainableAgriculture</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCRefrigeration</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCSustainableAgriculture</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCStockyards</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCFurrier</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCSpiceTrade</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCFurrier</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCTextileMills</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCStonemasons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCXPLandGrab</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCStonemasons</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCXPEconomicTheory</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCStonemasons</prereqtech>
       <age>0</age>
@@ -1068,7 +1068,7 @@
     </card>
     <card>
       <name>HCShipGalleys2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipGalleys1</prereqtech>
       <age>1</age>
@@ -1077,7 +1077,7 @@
     </card>
     <card>
       <name>HCShipGalleys3</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipGalleys2</prereqtech>
       <age>2</age>
@@ -1094,7 +1094,7 @@
     </card>
     <card>
       <name>HCShipOttomanAssaultFleet</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCShipGalleys3</prereqtech>
       <age>3</age>
@@ -1103,14 +1103,14 @@
     </card>
     <card>
       <name>HCXPOffshoreSupport</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCShipOttomanAssaultFleet</prereqtech>
       <age>3</age>
     </card>
     <card>
       <name>HCShipGalleons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>HCShipGalleys1</prereqtech>
       <age>1</age>
@@ -1119,7 +1119,7 @@
     </card>
     <card>
       <name>HCShipFrigates</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipGalleons</prereqtech>
       <age>2</age>
@@ -1128,7 +1128,7 @@
     </card>
     <card>
       <name>HCNavalCombat</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCShipFrigates</prereqtech>
       <age>1</age>
@@ -1144,7 +1144,7 @@
     </card>
     <card>
       <name>HCXPShipMonitorsTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>40</level>
       <prereqtech>HCNavalCombat</prereqtech>
       <age>3</age>
@@ -1152,14 +1152,14 @@
     </card>
     <card>
       <name>HCAdmirality</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
     <card>
       <name>HCCoastalDefensesTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -1193,7 +1193,7 @@
     </card>
     <card>
       <name>HCMercsManchu</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -1202,7 +1202,7 @@
     </card>
     <card>
       <name>DEHCMercsAskaris</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCMercsManchu</prereqtech>
       <age>3</age>
@@ -1211,7 +1211,7 @@
     </card>
     <card>
       <name>HCMercsStradiots</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -1220,7 +1220,7 @@
     </card>
     <card>
       <name>DEHCMercsBosniaks</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -1229,12 +1229,42 @@
     </card>
     <card>
       <name>HCMercsMamelukes</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
       <displayunitcount>4</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCMercsCircassians</name>
+      <maxcount>-1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <bindtotech>DEHCMercsCircassians</bindtotech>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCREVSennarHorsemen</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>XPRevolution</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <revoltcard>
+      </revoltcard>
+    </card>
+    <card>
+      <name>DEHCREVSudaneseAllies</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>XPRevolution</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
+      <revoltcard>
+      </revoltcard>
     </card>
     <card>
       <name>HCXPMercsCorsairsRepeat</name>
@@ -1246,7 +1276,7 @@
     </card>
     <card>
       <name>DEHCShipBerberAllies2Ottoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCMercsMamelukes</prereqtech>
       <age>2</age>
@@ -1255,7 +1285,7 @@
     </card>
     <card>
       <name>DEHCTengriAllies1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -1273,7 +1303,7 @@
     </card>
     <card>
       <name>DEHCPhanarAllies1</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
@@ -1290,15 +1320,24 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
+      <name>DEHCSufiAllies2</name>
+      <maxcount>-1</maxcount>
+      <level>10</level>
+      <prereqtech>HCMercsMamelukes</prereqtech>
+      <age>3</age>
+      <displayunitcount>25</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
       <name>HCMercenaryLoyalty</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>25</level>
       <prereqtech>HCMercsStradiots</prereqtech>
       <age>2</age>
     </card>
     <card>
       <name>HCPrivateers</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -1307,7 +1346,7 @@
     </card>
     <card>
       <name>HCPrivateers2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCPrivateers</prereqtech>
       <age>2</age>
@@ -1316,7 +1355,7 @@
     </card>
     <card>
       <name>DEHCShipMercXebecOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>HCPrivateers</prereqtech>
       <age>3</age>
@@ -1332,7 +1371,7 @@
     </card>
     <card>
       <name>DEHCHandMortarOttoman</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <bindtotech>DEHCREVHandMortar</bindtotech>
@@ -1340,7 +1379,7 @@
     </card>
     <card>
       <name>DEHCOttomanBattleshipCard</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
@@ -1356,7 +1395,7 @@
     </card>
     <card>
       <name>HCFoodSilos</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
@@ -1443,7 +1482,7 @@
     </card>
     <card>
       <name>DEHCREVCitizenship</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1453,7 +1492,7 @@
     </card>
     <card>
       <name>DEHCREVDhimma</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1463,7 +1502,7 @@
     </card>
     <card>
       <name>DEHCREVLoyalWarriors</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1472,7 +1511,7 @@
     </card>
     <card>
       <name>DEHCREVOutlawCombat</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1481,7 +1520,7 @@
     </card>
     <card>
       <name>DEHCREVBarbaryCombat</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1490,7 +1529,7 @@
     </card>
     <card>
       <name>DEHCREVCorsairCaptain</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1499,7 +1538,7 @@
     </card>
     <card>
       <name>DEHCREVSaleRovers</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1519,7 +1558,7 @@
     </card>
     <card>
       <name>DEHCREVShipXebec2</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1529,7 +1568,7 @@
     </card>
     <card>
       <name>DEHCREVBerberNomads</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1538,7 +1577,7 @@
     </card>
     <card>
       <name>DEHCREVShipBerberAllies</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1548,7 +1587,7 @@
     </card>
     <card>
       <name>DEHCREVShipZenataTeam</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <bindtotech>DEHCShipZenataTeam</bindtotech>
@@ -1559,10 +1598,20 @@
     </card>
     <card>
       <name>DEHCREVOttomanExpArmy</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
+      <displayunitcount>14</displayunitcount>
+      <revoltcard>
+      </revoltcard>
+    </card>
+    <card>
+      <name>HCREVShipKheviteFusiliers</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>XPRevolution</prereqtech>
+      <age>1</age>
       <displayunitcount>14</displayunitcount>
       <revoltcard>
       </revoltcard>
@@ -1572,18 +1621,18 @@
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
-      <age>3</age>
+      <age>1</age>
       <displayunitcount>4</displayunitcount>
       <revoltcard>
       </revoltcard>
     </card>
     <card>
-      <name>HCREVShipKheviteFusiliers</name>
+      <name>DEHCREVShipHorseArtillery2</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>14</displayunitcount>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
       <revoltcard>
       </revoltcard>
     </card>
@@ -1592,23 +1641,23 @@
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
+      <age>1</age>
       <displayunitcount>2</displayunitcount>
       <revoltcard>
       </revoltcard>
     </card>
     <card>
       <name>DEHCREVRangedCombatEgypt</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
+      <age>3</age>
       <revoltcard>
       </revoltcard>
     </card>
     <card>
       <name>DEHCREVNileFlood</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1618,7 +1667,7 @@
     </card>
     <card>
       <name>DEHCREVSuezCanal</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1627,18 +1676,8 @@
       </revoltcard>
     </card>
     <card>
-      <name>DEHCREVShipHorseArtillery2</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>2</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
       <name>DEHCREVNizamsEgypt</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1648,7 +1687,7 @@
     </card>
     <card>
       <name>DEHCREVGatlingCamels</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1658,7 +1697,7 @@
     </card>
     <card>
       <name>DEHCREVAskari</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1667,28 +1706,8 @@
       </revoltcard>
     </card>
     <card>
-      <name>DEHCREVSennarHorsemen</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>3</age>
-      <displayunitcount>5</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVSudaneseAllies</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>3</age>
-      <displayunitcount>15</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
       <name>DEHCREVHajduks</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1697,7 +1716,7 @@
     </card>
     <card>
       <name>DEHCREVHonved</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1706,7 +1725,7 @@
     </card>
     <card>
       <name>DEHCREVMagyarGrenadiers</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1724,7 +1743,7 @@
     </card>
     <card>
       <name>DEHCREVLegionHungarian</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1734,7 +1753,7 @@
     </card>
     <card>
       <name>DEHCREVCrabats</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1744,7 +1763,7 @@
     </card>
     <card>
       <name>DEHCREVPandours</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1754,7 +1773,7 @@
     </card>
     <card>
       <name>DEHCREVMagyarHussarsAlt</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1763,7 +1782,7 @@
     </card>
     <card>
       <name>DEHCREVOutlawMercCombat</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1792,7 +1811,7 @@
     </card>
     <card>
       <name>DEHCREVCavalryCombat</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <bindtotech>HCCavalryCombatOttoman</bindtotech>
       <age>1</age>
@@ -1821,7 +1840,7 @@
     </card>
     <card>
       <name>DEHCREVCitizenshipOutpost</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>2</age>
@@ -1831,7 +1850,7 @@
     </card>
     <card>
       <name>DEHCREVWallachianArchers</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1850,7 +1869,7 @@
     </card>
     <card>
       <name>DEHCREVRoshiorDragoons</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1859,7 +1878,7 @@
     </card>
     <card>
       <name>DEHCREVRidingSchool</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <bindtotech>HCRidingSchool</bindtotech>
       <age>1</age>
@@ -1868,7 +1887,7 @@
     </card>
     <card>
       <name>DEHCREVPhanariotes</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>1</age>
@@ -1887,7 +1906,7 @@
     </card>
     <card>
       <name>DEHCREVRussianExpArmy</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>XPRevolution</prereqtech>
       <age>3</age>
@@ -1897,7 +1916,7 @@
     </card>
     <card>
       <name>DEHCREVHandMortar</name>
-      <maxcount>1</maxcount>
+      <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <bindtotech>DEHCHandMortarOttoman</bindtotech>
@@ -2135,6 +2154,7 @@
         <card>DEHCREVGatlingCamels</card>
         <card>DEHCREVAskari</card>
         <card>DEHCREVSennarHorsemen</card>
+        <card>DEHCMercsCircassians</card>
         <card>DEHCREVSudaneseAllies</card>
         <card>DEHCHeavyInfHitpointsOttoman</card>
       </cards>
@@ -2591,6 +2611,7 @@
       <tech x="3.1" y="4.0">DEHCPhanarAllies2</tech>
       <tech x="3.1" y="4.0">DEHCPhanarAllies1</tech>
       <tech x="3.1" y="4.0">DEHCSufiAllies</tech>
+      <tech x="3.1" y="4.0">DEHCSufiAllies2</tech>
       <tech x="4.6" y="4.0">DEHCMercsBosniaks</tech>
       <tech x="3.9" y="3.0">HCMercsMamelukes</tech>
       <tech x="3.9" y="4.0">DEHCShipBerberAllies2Ottoman</tech>
@@ -2600,6 +2621,7 @@
       <tech x="4.6" y="1.0">DEHCTheaters</tech>
       <tech x="4.6" y="4.0">DEHCMercsAskaris</tech>
       <tech x="5.4" y="3.0">HCMercsManchu</tech>
+      <tech x="5.4" y="3.0">DEHCMercsCircassians</tech>
       <tech x="5.4" y="5.0">HCMercsAsian</tech>
       <tech x="6.1" y="3.0">HCMercsStradiots</tech>
       <tech x="6.1" y="5.0">HCMercenaryLoyalty</tech>
@@ -2627,6 +2649,7 @@
       <tech x="3.1" y="4.0">DEHCPhanarAllies2</tech>
       <tech x="3.1" y="4.0">DEHCPhanarAllies1</tech>
       <tech x="3.1" y="4.0">DEHCSufiAllies</tech>
+      <tech x="3.1" y="4.0">DEHCSufiAllies2</tech>
       <tech x="4.6" y="4.0">DEHCMercsBosniaks</tech>
       <tech x="3.9" y="3.0">HCMercsMamelukes</tech>
       <tech x="3.9" y="4.0">DEHCShipBerberAllies2Ottoman</tech>
@@ -2636,6 +2659,7 @@
       <tech x="4.6" y="1.0">DEHCTheaters</tech>
       <tech x="4.6" y="4.0">DEHCMercsAskaris</tech>
       <tech x="5.4" y="3.0">HCMercsManchu</tech>
+      <tech x="5.4" y="3.0">DEHCMercsCircassians</tech>
       <tech x="5.4" y="5.0">HCMercsAsian</tech>
       <tech x="6.1" y="3.0">HCMercsStradiots</tech>
       <tech x="6.1" y="5.0">HCMercenaryLoyalty</tech>

@@ -558,7 +558,7 @@
       <effect type="Data" amount="0.80" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">Strelet</target>
       </effect>
-      <effect type="Data" amount="0.80" subtype="Hitpoints" relativity="BasePercent">
+      <effect type="Data" amount="0.9333333" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">deRussianHalberdier</target>
       </effect>
       <effect type="Data" amount="0.80" subtype="Damage" allactions="1" relativity="BasePercent">
@@ -7703,6 +7703,8 @@
       </effect>
       <effect type="SetName" proto="deMercWagon" culture="none" newname="124494">
       </effect>
+      <effect type="SetName" proto="deMercCircassian" culture="none" newname="130568">
+      </effect>
       <effect type="Data" action="Build" amount="0.40" subtype="WorkRate" unittype="TownCenter" relativity="Assign">
         <target type="ProtoUnit">LogicalTypeLandEconomy</target>
       </effect>
@@ -7883,6 +7885,9 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">deNatQizilbash</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMurid</target>
+      </effect>
       <effect type="TechStatus" status="obtainable">ypNatHonoredSufi</effect>
       <effect type="TechStatus" status="obtainable">YPNatSufiFasting</effect>
       <effect type="TechStatus" status="obtainable">ypNatDisciplinedSufi</effect>
@@ -7891,6 +7896,26 @@
       <effect type="TechStatus" status="obtainable">ypNativeTradeTreatySufi</effect>
       <effect type="TechStatus" status="obtainable">YPNativeJunk</effect>
       <effect type="TechStatus" status="obtainable">YPNativeCatamaran</effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMurid</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMurid</target>
+      </effect>
+      <effect type="SetName" proto="deNatMurid" culture="none" newname="130563">
+      </effect>
+      <effect type="SetName" proto="deNatMercMurid" culture="none" newname="130563">
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMercMurid</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMercMurid</target>
+      </effect>
+      <effect type="SetName" proto="deNatMurid" culture="none" newname="130565" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+      <effect type="SetName" proto="deNatMercMurid" culture="none" newname="130565" reqtech="ImpLegendaryNativesShadow">
+      </effect>
     </effects>
   </tech>
   <tech name="ypNativeUdasi" type="Normal">
@@ -11515,6 +11540,7 @@
     <cost resourcetype="Wood">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\bayonet\bayonet.png</icon>
     <rollovertextid>23334</rollovertextid>
@@ -11945,7 +11971,6 @@
     <cost resourcetype="Wood">600.0000</cost>
     <cost resourcetype="Gold">600.0000</cost>
     <researchpoints>60.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\bastion\bastion.png</icon>
     <rollovertextid>23451</rollovertextid>
@@ -12153,6 +12178,7 @@
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_mustangs\nat_mustangs.png</icon>
     <rollovertextid>23526</rollovertextid>
@@ -12324,6 +12350,7 @@
     <cost resourcetype="Gold">125.0000</cost>
     <cost resourcetype="Wood">125.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_textile_craftsmanship\nat_textile_craftsmanship.png</icon>
     <rollovertextid>23607</rollovertextid>
@@ -12362,6 +12389,7 @@
     <cost resourcetype="Food">180.0000</cost>
     <cost resourcetype="Gold">180.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_guerilla_wars\nat_guerilla_wars.png</icon>
     <rollovertextid>125180</rollovertextid>
@@ -13298,7 +13326,6 @@
     <displaynameid>23885</displaynameid>
     <cost resourcetype="Gold">0.0000</cost>
     <researchpoints>15.0000</researchpoints>
-    <researchlimit>4</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\coffee_trade\coffee_trade.png</icon>
     <rollovertextid>126986</rollovertextid>
@@ -13825,7 +13852,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24202</rollovertextid>
@@ -13867,7 +13893,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24206</rollovertextid>
@@ -13913,7 +13938,6 @@
     <cost resourcetype="Wood">500.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24214</rollovertextid>
@@ -13955,7 +13979,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24218</rollovertextid>
@@ -14013,7 +14036,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24226</rollovertextid>
@@ -14047,7 +14069,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>24230</rollovertextid>
@@ -14248,6 +14269,7 @@
     <cost resourcetype="Wood">150.0000</cost>
     <cost resourcetype="Gold">150.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_poison_arrow_frogs\nat_poison_arrow_frogs.png</icon>
     <rollovertextid>125179</rollovertextid>
@@ -14650,6 +14672,7 @@
     <cost resourcetype="Food">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_basket_weaving\nat_basket_weaving.png</icon>
     <rollovertextid>25261</rollovertextid>
@@ -14812,6 +14835,7 @@
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\quechua\diet.png</icon>
     <rollovertextid>25920</rollovertextid>
@@ -14865,6 +14889,7 @@
     <cost resourcetype="Food">175.0000</cost>
     <cost resourcetype="Gold">175.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\quechua\metalworking.png</icon>
     <rollovertextid>25922</rollovertextid>
@@ -15037,6 +15062,7 @@
     <cost resourcetype="Food">300.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_potlatch\nat_potlatch.png</icon>
     <rollovertextid>26256</rollovertextid>
@@ -15202,6 +15228,7 @@
     <flag>DECostConvertToInfluence</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
+      <techstatus status="Active">Carronade</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" action="BroadsideAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
@@ -15548,6 +15575,7 @@
     <cost resourcetype="Wood">120.0000</cost>
     <cost resourcetype="Gold">120.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_calendar\nat_calendar.png</icon>
     <rollovertextid>29010</rollovertextid>
@@ -16808,6 +16836,7 @@
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_kasiri_beer\nat_kasiri_beer.png</icon>
     <rollovertextid>30622</rollovertextid>
@@ -16980,7 +17009,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30932</rollovertextid>
@@ -17012,7 +17040,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30936</rollovertextid>
@@ -17044,7 +17071,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30944</rollovertextid>
@@ -17076,7 +17102,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_spear_infantry\imperial_spear_infantry.png</icon>
     <rollovertextid>30948</rollovertextid>
@@ -17108,7 +17133,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
     <rollovertextid>30958</rollovertextid>
@@ -17140,7 +17164,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30961</rollovertextid>
@@ -17171,7 +17194,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30965</rollovertextid>
@@ -17203,7 +17225,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
     <rollovertextid>30979</rollovertextid>
@@ -17269,7 +17290,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_grenadier_artillery\imperial_grenadier_artillery.png</icon>
     <rollovertextid>30988</rollovertextid>
@@ -17331,7 +17351,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>30995</rollovertextid>
@@ -17523,6 +17542,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_grenadier_artillery\imperial_grenadier_artillery.png</icon>
     <rollovertextid>31024</rollovertextid>
@@ -17554,6 +17574,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
     <rollovertextid>31029</rollovertextid>
@@ -17614,6 +17635,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_archer_infantry\imperial_archer_infantry.png</icon>
     <rollovertextid>31045</rollovertextid>
@@ -17645,6 +17667,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_sword_infantry\imperial_sword_infantry.png</icon>
     <rollovertextid>31049</rollovertextid>
@@ -17675,6 +17698,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>31053</rollovertextid>
@@ -17705,6 +17729,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>31057</rollovertextid>
@@ -17735,6 +17760,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>31061</rollovertextid>
@@ -17778,6 +17804,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>31065</rollovertextid>
@@ -17808,6 +17835,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31069</rollovertextid>
@@ -17838,6 +17866,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31073</rollovertextid>
@@ -17868,6 +17897,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31077</rollovertextid>
@@ -17894,6 +17924,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31081</rollovertextid>
@@ -17919,6 +17950,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31085</rollovertextid>
@@ -18073,6 +18105,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_navy\imperial_navy.png</icon>
     <rollovertextid>31111</rollovertextid>
@@ -18214,6 +18247,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>31121</rollovertextid>
@@ -18239,6 +18273,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_navy\imperial_navy.png</icon>
     <rollovertextid>31185</rollovertextid>
@@ -18265,6 +18300,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
     <rollovertextid>31190</rollovertextid>
@@ -18378,7 +18414,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_ceremonial_feast\nat_ceremonial_feast.png</icon>
     <rollovertextid>31477</rollovertextid>
@@ -18408,6 +18443,7 @@
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_sequoyah_syllabary\nat_sequoyah_syllabary.png</icon>
     <rollovertextid>31484</rollovertextid>
@@ -18427,6 +18463,7 @@
     <cost resourcetype="Food">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_trade_language\nat_trade_language.png</icon>
     <rollovertextid>31486</rollovertextid>
@@ -18448,6 +18485,7 @@
     <cost resourcetype="Food">175.0000</cost>
     <cost resourcetype="Gold">175.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native_forest_burning\nat_forest_burning.png</icon>
     <rollovertextid>31497</rollovertextid>
@@ -18467,6 +18505,7 @@
     <displaynameid>31523</displaynameid>
     <cost resourcetype="Food">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_knighthood\imp_knighthood.png</icon>
     <rollovertextid>31522</rollovertextid>
@@ -18486,7 +18525,7 @@
     <displaynameid>31528</displaynameid>
     <cost resourcetype="Gold">2000.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>4</researchlimit>
+    <researchlimit>5</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_immigrants\imp_immigrants.png</icon>
     <rollovertextid>31527</rollovertextid>
@@ -18520,13 +18559,13 @@
       <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
@@ -18796,6 +18835,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
     <rollovertextid>32069</rollovertextid>
@@ -18915,6 +18955,7 @@
     <cost resourcetype="Food">1000.0000</cost>
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\deforestation\deforestation.png</icon>
     <rollovertextid>32361</rollovertextid>
@@ -20416,6 +20457,9 @@
       </effect>
       <effect type="CommandAdd" proto="Bank" page="6" column="2">
         <target type="ProtoUnit">Envoy</target>
+      </effect>
+      <effect type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
       </effect>
       <effect type="TextOutput">41825</effect>
     </effects>
@@ -22007,7 +22051,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>35191</rollovertextid>
@@ -29342,7 +29385,7 @@
   </tech>
   <tech name="HCSilversmithGerman" type="Normal">
     <dbid>2514</dbid>
-    <displaynameid>36534</displaynameid>
+    <displaynameid>35158</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -29671,7 +29714,7 @@
   </tech>
   <tech name="HCCigarRollerGerman" type="Normal">
     <dbid>2522</dbid>
-    <displaynameid>36551</displaynameid>
+    <displaynameid>24671</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -29687,9 +29730,6 @@
         </target>
       </effect>
       <effect type="TextOutput">41821</effect>
-      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="ypRicePaddy" relativity="BasePercent">
-        <target type="ProtoUnit">AbstractVillager</target>
-      </effect>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="deField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -32429,6 +32469,7 @@
     <cost resourcetype="Food">200.0000</cost>
     <cost resourcetype="Wood">300.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\caracole\caracole.png</icon>
     <rollovertextid>38296</rollovertextid>
@@ -38652,7 +38693,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>44394</rollovertextid>
@@ -38684,7 +38724,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>44398</rollovertextid>
@@ -38726,7 +38765,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>44402</rollovertextid>
@@ -38768,7 +38806,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>44406</rollovertextid>
@@ -40498,7 +40535,7 @@
       <techstatus status="Active">GreenCornCeremony</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
@@ -40513,22 +40550,22 @@
       <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="AbstractFolwark" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractFolwark" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="AbstractFolwark" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractFolwark" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="AutoGatherFood" amount="1.50" subtype="WorkRate" unittype="Food" relativity="BasePercent">
+      <effect type="Data" action="AutoGatherFood" amount="1.25" subtype="WorkRate" unittype="Food" relativity="BasePercent">
         <target type="ProtoUnit">deHacienda</target>
       </effect>
     </effects>
@@ -41408,10 +41445,10 @@
       </effect>
       <effect type="TechStatus" status="unobtainable">TribalSiouxWisewoman5</effect>
       <effect type="TechStatus" status="unobtainable">TribalSiouxWisewoman4</effect>
-      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -41435,10 +41472,10 @@
         </target>
       </effect>
       <effect type="TechStatus" status="unobtainable">TribalSiouxWisewoman5</effect>
-      <effect type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -41461,10 +41498,10 @@
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -41691,6 +41728,7 @@
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Cult_of_the_Dead.png</icon>
     <rollovertextid>45359</rollovertextid>
@@ -41708,6 +41746,7 @@
     <cost resourcetype="Wood">175.0000</cost>
     <cost resourcetype="Gold">175.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Food_of_the_gods.png</icon>
     <rollovertextid>45361</rollovertextid>
@@ -41773,6 +41812,7 @@
     <cost resourcetype="Food">225.0000</cost>
     <cost resourcetype="Gold">225.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\cloud_people.png</icon>
     <rollovertextid>45363</rollovertextid>
@@ -41854,6 +41894,7 @@
     <cost resourcetype="Wood">75.0000</cost>
     <cost resourcetype="Gold">75.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Fish_Wedding.png</icon>
     <rollovertextid>45369</rollovertextid>
@@ -41892,6 +41933,7 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\trade_dominance.png</icon>
     <rollovertextid>45373</rollovertextid>
@@ -42069,7 +42111,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>45392</rollovertextid>
@@ -42131,6 +42172,7 @@
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">150.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Strategy.png</icon>
     <rollovertextid>45397</rollovertextid>
@@ -42151,6 +42193,7 @@
     <cost resourcetype="Wood">150.0000</cost>
     <cost resourcetype="Gold">150.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\huckleberry_festival.png</icon>
     <rollovertextid>45399</rollovertextid>
@@ -42178,6 +42221,7 @@
     <cost resourcetype="Wood">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>15.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\work_ethos.png</icon>
     <rollovertextid>45401</rollovertextid>
@@ -42295,6 +42339,7 @@
     <cost resourcetype="Food">175.0000</cost>
     <cost resourcetype="Wood">125.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Craftmanship.png</icon>
     <rollovertextid>45403</rollovertextid>
@@ -42338,6 +42383,7 @@
     <displaynameid>45406</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Shepherds.png</icon>
     <rollovertextid>45405</rollovertextid>
@@ -42385,6 +42431,7 @@
     <cost resourcetype="Wood">100.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\weaving.png</icon>
     <rollovertextid>45407</rollovertextid>
@@ -42408,6 +42455,7 @@
     <cost resourcetype="Wood">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\ad-Mapu.png</icon>
     <rollovertextid>45416</rollovertextid>
@@ -42452,6 +42500,7 @@
     <cost resourcetype="Food">225.0000</cost>
     <cost resourcetype="Wood">225.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\treaty_of_quillin.png</icon>
     <rollovertextid>45426</rollovertextid>
@@ -42471,6 +42520,7 @@
     <cost resourcetype="Food">200.0000</cost>
     <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\Tactics.png</icon>
     <rollovertextid>45428</rollovertextid>
@@ -43583,6 +43633,7 @@
     <displaynameid>46003</displaynameid>
     <cost resourcetype="Gold">2000.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>5</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_immigrants\imp_immigrants.png</icon>
     <rollovertextid>46002</rollovertextid>
@@ -45422,12 +45473,12 @@
       <effect type="Data" amount="0.50" subtype="BuildPoints" relativity="Percent">
         <target type="ProtoUnit">FortFrontier</target>
       </effect>
-      <effect type="Data" amount="0.50" subtype="BuildPoints" relativity="Percent">
-        <target type="ProtoUnit">AbstractWall</target>
-      </effect>
       <effect type="TextOutput">46854</effect>
       <effect type="Data" amount="0.50" subtype="BuildPoints" relativity="Percent">
         <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="BuildPoints" relativity="Percent">
+        <target type="ProtoUnit">AbstractWall</target>
       </effect>
     </effects>
   </tech>
@@ -48252,7 +48303,7 @@
     <rollovertextid>47260</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="TextOutput">47263</effect>
+      <effect type="TextOutputTechName">110130</effect>
       <effect type="ResourceExchange" multiplier="1.20" toresource="Gold" fromresource="Food">
       </effect>
     </effects>
@@ -50315,6 +50366,7 @@
     <cost resourcetype="Food">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\Sharia.png</icon>
     <rollovertextid>61108</rollovertextid>
@@ -50452,6 +50504,7 @@
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\Pilgrimage.png</icon>
     <rollovertextid>61112</rollovertextid>
@@ -50821,7 +50874,6 @@
     <cost resourcetype="Food">300.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\Merritocracy.png</icon>
     <rollovertextid>61144</rollovertextid>
@@ -51110,7 +51162,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61154</rollovertextid>
@@ -51152,7 +51203,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61162</rollovertextid>
@@ -51194,7 +51244,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61146</rollovertextid>
@@ -51256,7 +51305,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61158</rollovertextid>
@@ -51300,7 +51348,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61150</rollovertextid>
@@ -51334,6 +51381,26 @@
       </effect>
       <effect type="SetName" proto="deNatMercQizilbash" culture="none" newname="61186" reqtech="ImpLegendaryNativesShadow">
       </effect>
+      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMurid</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMurid</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMercMurid</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">deNatMercMurid</target>
+      </effect>
+      <effect type="SetName" proto="deNatMurid" culture="none" newname="130564">
+      </effect>
+      <effect type="SetName" proto="deNatMercMurid" culture="none" newname="130564">
+      </effect>
+      <effect type="SetName" proto="deNatMurid" culture="none" newname="130565" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+      <effect type="SetName" proto="deNatMercMurid" culture="none" newname="130565" reqtech="ImpLegendaryNativesShadow">
+      </effect>
     </effects>
   </tech>
   <tech name="ypNatHonoredUdasi" type="Normal">
@@ -51342,7 +51409,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\honered_natives.png</icon>
     <rollovertextid>61166</rollovertextid>
@@ -55000,7 +55066,7 @@
     <flag>HomeCity</flag>
     <effects>
       <effect type="TextOutput">62628</effect>
-      <effect type="ResourceExchange" multiplier="0.83" toresource="Trade" fromresource="Gold">
+      <effect type="ResourceExchange" multiplier="0.75" toresource="Trade" fromresource="Gold">
       </effect>
     </effects>
   </tech>
@@ -55241,7 +55307,6 @@
     <displaynameid>62930</displaynameid>
     <cost resourcetype="Trade">700.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\mercantilism\mercantilism.png</icon>
     <rollovertextid>65915</rollovertextid>
@@ -56595,7 +56660,7 @@
   </tech>
   <tech name="YPHCIronmongerIndians" type="Normal">
     <dbid>4370</dbid>
-    <displaynameid>63315</displaynameid>
+    <displaynameid>34546</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -56668,7 +56733,7 @@
   </tech>
   <tech name="YPHCSilversmithIndians" type="Normal">
     <dbid>4372</dbid>
-    <displaynameid>63321</displaynameid>
+    <displaynameid>35158</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -57292,22 +57357,22 @@
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">AbstractVillager</target>
-      </effect>
       <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="deField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="AutoGatherFood" amount="1.50" subtype="WorkRate" unittype="Food" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="AutoGatherFood" amount="1.25" subtype="WorkRate" unittype="Food" relativity="BasePercent">
         <target type="ProtoUnit">deHacienda</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -65374,7 +65439,7 @@
   <tech name="ypConsulateJapaneseMeijiRestoration" type="Normal">
     <dbid>4942</dbid>
     <displaynameid>68291</displaynameid>
-    <cost resourcetype="Trade">3250.0000</cost>
+    <cost resourcetype="Trade">3500.0000</cost>
     <researchpoints>90.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\asians\meiji_restoration.png</icon>
@@ -69689,7 +69754,7 @@
   </tech>
   <tech name="ypHCSilversmith" type="Normal">
     <dbid>5237</dbid>
-    <displaynameid>70245</displaynameid>
+    <displaynameid>35158</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -70542,7 +70607,7 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">SettlerNative</target>
       </effect>
-      <effect type="Data" amount="90.00" subtype="BuildLimit" relativity="Assign">
+      <effect type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">SettlerNative</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -79403,7 +79468,7 @@
   <tech name="DEChurchGustavianGuards" type="Normal">
     <dbid>6383</dbid>
     <displaynameid>91620</displaynameid>
-    <cost resourcetype="Food">1700.0000</cost>
+    <cost resourcetype="Food">1500.0000</cost>
     <researchpoints>15.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\sweden\gustavian_guards.png</icon>
@@ -79448,7 +79513,7 @@
     <flag>DEHCCardDynamicCount</flag>
     <effects>
       <effect type="TechStatus" status="active">DESellTorp</effect>
-      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitByUnitCount" counttype="AbstractTorp" unittype="deCarolean" relativity="Absolute">
+      <effect type="Data" amount="0.50" subtype="FreeHomeCityUnitByUnitCount" counttype="AbstractTorp" unittype="deCarolean" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -79460,7 +79525,7 @@
   <tech name="DEHCDalecarlianRebellion" type="Normal">
     <dbid>6385</dbid>
     <displaynameid>91627</displaynameid>
-    <cost resourcetype="Gold">400.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -79725,7 +79790,7 @@
         <target type="Player">
         </target>
       </effect>
-      <effect type="TextOutput">91748</effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="DEHCExplorerSwedish" type="Normal">
@@ -81269,6 +81334,9 @@
       <effect type="Data" amount="1.00" subtype="AddTrain" unittype="MercMameluke" relativity="Absolute">
         <target type="ProtoUnit">Stable</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">DEHCMercsCircassians</target>
+      </effect>
       <effect type="InitiateRevolution">
       </effect>
       <effect type="TechStatus" status="active">DERevolutionSharedEffects</effect>
@@ -81657,6 +81725,7 @@
       </effect>
       <effect type="TechStatus" status="active">DERevolutionSharedEffects</effect>
       <effect type="TechStatus" status="obtainable">Bayonet</effect>
+      <effect type="TechStatus" status="obtainable">DEHCREVWallachianArchersShadow</effect>
       <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Outpost</target>
       </effect>
@@ -82978,12 +83047,6 @@
       <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Blockhouse</target>
       </effect>
-      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="CavalryArcher" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="CavalryArcher" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="CavalryArcher" relativity="Absolute">
         <target type="ProtoUnit">deIconREVWallachianHorseArcher</target>
       </effect>
@@ -83761,7 +83824,7 @@
       <effect type="CommandAdd" proto="MercJaeger" page="2" column="4">
         <target type="ProtoUnit">Blockhouse</target>
       </effect>
-      <effect type="TextOutput">91746</effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="DEHCInfantryGuns" type="Normal">
@@ -83779,7 +83842,7 @@
       <effect type="Data" amount="0.85" subtype="TrainPoints" relativity="BasePercent">
         <target type="ProtoUnit">deLeatherCannon</target>
       </effect>
-      <effect type="TextOutput">91747</effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="DEHCShipCaroleans1" type="Normal">
@@ -90200,6 +90263,7 @@
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Wood">250.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\tavern\folk_heroes.png</icon>
     <rollovertextid>110121</rollovertextid>
@@ -95110,10 +95174,10 @@
       <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-      <effect type="Data2" action="Gather" amount="1.40" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Food" unittype="ypRicePaddy" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect type="Data2" action="Gather" amount="1.40" subtype="WorkRateSpecific" resource="Food" unittype="deHacienda" relativity="BasePercent">
@@ -96286,6 +96350,10 @@
       <effect type="SetName" proto="deNatQizilbash" culture="none" newname="61186">
       </effect>
       <effect type="SetName" proto="deNatMercQizilbash" culture="none" newname="61186">
+      </effect>
+      <effect type="SetName" proto="deNatMurid" culture="none" newname="130565">
+      </effect>
+      <effect type="SetName" proto="deNatMercMurid" culture="none" newname="130565">
       </effect>
       <effect type="SetName" proto="deNatTatarArcher" culture="none" newname="61174">
       </effect>
@@ -100950,6 +101018,7 @@
     <cost resourcetype="Wood">150.0000</cost>
     <cost resourcetype="Gold">150.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\sweden\finnhorses.png</icon>
     <rollovertextid>23526</rollovertextid>
@@ -104854,7 +104923,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>102641</rollovertextid>
@@ -105216,7 +105284,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>102663</rollovertextid>
@@ -105399,6 +105466,7 @@
     <cost resourcetype="Food">50.0000</cost>
     <cost resourcetype="Wood">50.0000</cost>
     <researchpoints>5.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\africans\natives\aka_palm_oil.png</icon>
     <rollovertextid>102674</rollovertextid>
@@ -105607,7 +105675,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>102676</rollovertextid>
@@ -106066,6 +106133,7 @@
     <cost resourcetype="Wood">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>50.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\africans\natives\som_lighthouse.png</icon>
     <rollovertextid>102703</rollovertextid>
@@ -106215,7 +106283,6 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
     <rollovertextid>102705</rollovertextid>
@@ -106257,7 +106324,6 @@
     <cost resourcetype="Food">100.0000</cost>
     <cost resourcetype="Wood">100.0000</cost>
     <researchpoints>40.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\africans\natives\sud_zariba_fence.png</icon>
     <rollovertextid>102711</rollovertextid>
@@ -106299,7 +106365,6 @@
     <cost resourcetype="Food">200.0000</cost>
     <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>40.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\africans\natives\sud_zariba_palisade.png</icon>
     <rollovertextid>102713</rollovertextid>
@@ -106434,7 +106499,6 @@
   <tech name="DENatSudaneseRedSeaTradeShadow" type="Normal">
     <dbid>8097</dbid>
     <researchpoints>0.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>OBTAINABLE</status>
     <flag>Shadow</flag>
     <prereqs>
@@ -109011,10 +109075,16 @@
         </target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">ypNatConquistador</target>
+        <target type="ProtoUnit">ypNatMercConquistador</target>
       </effect>
-      <effect type="CommandAdd" proto="ypNatConquistador" page="0" column="10">
+      <effect type="CommandAdd" proto="ypNatMercConquistador" page="0" column="10">
         <target type="ProtoUnit">dePalace</target>
+      </effect>
+      <effect type="CommandAdd" proto="ypNatMercConquistador" page="0" column="1">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="PopulationCount" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
       </effect>
       <effect type="SetName" proto="deTrainMosqueWagon" culture="none" newname="64347" newrollover="69294" newshortrollover="69293">
       </effect>
@@ -109546,6 +109616,9 @@
       <techstatus status="Active">Colonialize</techstatus>
     </prereqs>
     <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deMercCircassian</target>
+      </effect>
     </effects>
   </tech>
   <tech name="DESaloonSudaneseRider" type="Normal">
@@ -114695,7 +114768,7 @@
     <dbid>8485</dbid>
     <displaynameid>80592</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-    <cost resourcetype="Wood">250.0000</cost>
+    <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\inca\wamani.png</icon>
@@ -116200,6 +116273,7 @@
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\lenape\lenape_ceremony.png</icon>
     <rollovertextid>112096</rollovertextid>
@@ -116217,6 +116291,7 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\lenape\lenape_clans.png</icon>
     <rollovertextid>112098</rollovertextid>
@@ -116234,6 +116309,7 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\lenape\lenape_three_sisters.png</icon>
     <rollovertextid>112100</rollovertextid>
@@ -117946,7 +118022,13 @@
         </target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">ypNatConquistador</target>
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="CommandAdd" proto="ypNatMercConquistador" page="0" column="1">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="PopulationCount" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
       </effect>
       <effect type="TechStatus" status="obtainable">BigAztecScoutingParty</effect>
       <effect type="TechStatus" status="obtainable">BigAztecWarParty</effect>
@@ -117978,12 +118060,12 @@
       <effect type="CommandAdd" tech="NatChocolateRecipes" page="1" column="22">
         <target type="ProtoUnit">NativeEmbassy</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
       <effect civ="Jesuit" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
         <target type="Player">
         </target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">NativeEmbassy</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
@@ -120675,7 +120757,7 @@
   <tech name="DEStateReligion" type="Normal">
     <dbid>7629</dbid>
     <displaynameid>112712</displaynameid>
-    <cost resourcetype="Gold">500.0000</cost>
+    <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>5.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\State_Religion.png</icon>
@@ -135859,7 +135941,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122419</rollovertextid>
@@ -135981,7 +136062,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122406</rollovertextid>
@@ -136123,7 +136203,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122426</rollovertextid>
@@ -136265,7 +136344,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122439</rollovertextid>
@@ -136387,7 +136465,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122449</rollovertextid>
@@ -136509,7 +136586,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122456</rollovertextid>
@@ -136611,7 +136687,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122466</rollovertextid>
@@ -136713,7 +136788,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
     <rollovertextid>122476</rollovertextid>
@@ -136835,7 +136909,6 @@
     <cost resourcetype="Wood">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>10.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
     <rollovertextid>122486</rollovertextid>
@@ -140412,6 +140485,7 @@
     <cost resourcetype="Wood">250.0000</cost>
     <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\habsburg\congress_of_vienna.png</icon>
     <rollovertextid>122278</rollovertextid>
@@ -140429,6 +140503,7 @@
     <displaynameid>122281</displaynameid>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\habsburg\crown_lands.png</icon>
     <rollovertextid>122280</rollovertextid>
@@ -140752,6 +140827,7 @@
     <cost resourcetype="Wood">300.0000</cost>
     <cost resourcetype="Gold">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\bourbon\bourbon_reforms.png</icon>
     <rollovertextid>122285</rollovertextid>
@@ -140941,6 +141017,7 @@
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Wood">300.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\vasa\hanseatic_league.png</icon>
     <rollovertextid>124504</rollovertextid>
@@ -141257,7 +141334,6 @@
     <cost resourcetype="Food">350.0000</cost>
     <cost resourcetype="Wood">350.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\jagiellon\samartism.png</icon>
     <rollovertextid>124518</rollovertextid>
@@ -141298,6 +141374,7 @@
     <displaynameid>124521</displaynameid>
     <cost resourcetype="Wood">135.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\jagiellon\folwarks.png</icon>
     <rollovertextid>124520</rollovertextid>
@@ -141462,6 +141539,7 @@
     <displaynameid>124529</displaynameid>
     <cost resourcetype="Gold">500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\phanar\phanarion.png</icon>
     <rollovertextid>124528</rollovertextid>
@@ -141902,7 +141980,6 @@
     <cost resourcetype="Food">10000.0000</cost>
     <cost resourcetype="Gold">10000.0000</cost>
     <researchpoints>90.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\hanover\victorian_era.png</icon>
     <rollovertextid>124556</rollovertextid>
@@ -142191,7 +142268,6 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
-    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_grenadier_artillery\imperial_grenadier_artillery.png</icon>
     <rollovertextid>124569</rollovertextid>
@@ -146824,7 +146900,7 @@
     <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <flag>DEIndustrialMercShipment</flag>
     <effects>
-      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="25.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+      <effect type="Data" amount="25.00" subtype="FreeHomeCityUnit" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -148889,6 +148965,7 @@
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>60.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\maya_pyramids.png</icon>
     <rollovertextid>125184</rollovertextid>
@@ -150704,6 +150781,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_archer_infantry\imperial_archer_infantry.png</icon>
     <rollovertextid>200104</rollovertextid>
@@ -154316,6 +154394,7 @@
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
     <rollovertextid>125295</rollovertextid>
@@ -156097,6 +156176,9 @@
         <target type="ProtoUnit">deMercBattleship</target>
       </effect>
       <effect type="CommandAdd" proto="deMercCranequinier" page="6" column="0">
+        <target type="ProtoUnit">deMercBattleship</target>
+      </effect>
+      <effect type="CommandAdd" proto="deMercCircassian" page="6" column="0">
         <target type="ProtoUnit">deMercBattleship</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
@@ -158195,6 +158277,7 @@
     <cost resourcetype="Food">350.0000</cost>
     <cost resourcetype="Gold">350.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\seminole_invincibles.png</icon>
     <rollovertextid>90970</rollovertextid>
@@ -158873,6 +158956,9 @@
       <effect type="TechStatus" status="obtainable">YPNatSufiPilgramage</effect>
       <effect type="TechStatus" status="obtainable">YPNatSufiFasting</effect>
       <effect type="CommandAdd" proto="deNatQizilbash" page="0" column="1">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="CommandAdd" proto="deNatMurid" page="0" column="2">
         <target type="ProtoUnit">NativeEmbassy</target>
       </effect>
       <effect type="CommandAdd" tech="ypNatDisciplinedSufi" page="1" column="25">
@@ -169577,7 +169663,7 @@
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
+      <effect type="Data" amount="1.40" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">deEspingol</target>
       </effect>
       <effect type="Data" amount="1.40" subtype="Damage" allactions="1" relativity="BasePercent">
@@ -172771,10 +172857,6 @@
         <target type="Player">
         </target>
       </effect>
-      <effect tech="DECustomsHouseAge4SingleShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofFood" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
       <effect tech="DEStowageCrateShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofFood" relativity="Absolute">
         <target type="Player">
         </target>
@@ -172831,10 +172913,6 @@
         <target type="Player">
         </target>
       </effect>
-      <effect tech="DECustomsHouseAge4SingleShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofWood" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
       <effect tech="DEStowageCrateShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofWood" relativity="Absolute">
         <target type="Player">
         </target>
@@ -172888,10 +172966,6 @@
         </target>
       </effect>
       <effect tech="DECustomsHouseAge4SingleShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofCoinLarge" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-      <effect tech="DECustomsHouseAge4SingleShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="CrateofCoin" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -173379,10 +173453,10 @@
     <flag>HomeCity</flag>
     <flag>TeamTech</flag>
     <effects>
-      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">AbstractLightCavalry</target>
       </effect>
-      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+      <effect type="Data" amount="1.10" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractLightCavalry</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
@@ -175473,7 +175547,7 @@
     <rollovertextid>130554</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" action="BlunderbussAttack" amount="6.00" subtype="Damage" relativity="Absolute">
+      <effect type="Data" action="BlunderbussAttack" amount="4.00" subtype="Damage" relativity="Absolute">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect type="Data" amount="1.40" subtype="Hitpoints" relativity="BasePercent">
@@ -176532,6 +176606,7 @@
     <cost resourcetype="Food">150.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\stuart\castle_houses.png</icon>
     <rollovertextid>130630</rollovertextid>
@@ -176552,6 +176627,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Wood">1000.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\stuart\jacobite_rising.png</icon>
     <rollovertextid>130632</rollovertextid>
@@ -176659,6 +176735,7 @@
     <displaynameid>130646</displaynameid>
     <cost resourcetype="Wood">350.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\europeans\stuart\scottish_sheep_culture.png</icon>
     <rollovertextid>130647</rollovertextid>
@@ -176953,7 +177030,7 @@
     <effects>
       <effect type="TechStatus" status="unobtainable">DETradeRouteXPShadow</effect>
       <effect type="TechStatus" status="active">DETradeRouteAllResourcesShadow</effect>
-      <effect type="Data" amount="1.10" subtype="GatherBonus" relativity="Assign">
+      <effect type="Data" amount="1.15" subtype="GatherBonus" relativity="Assign">
         <target type="Player">
         </target>
       </effect>
@@ -177058,7 +177135,7 @@
   <tech name="DEHouseDisruption" type="Normal">
     <dbid>12006</dbid>
     <displaynameid>130291</displaynameid>
-    <cost resourcetype="Wood">250.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
     <cost resourcetype="Food">150.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -177161,7 +177238,7 @@
     <dbid>12008</dbid>
     <displaynameid>130354</displaynameid>
     <cost resourcetype="Food">250.0000</cost>
-    <cost resourcetype="Wood">500.0000</cost>
+    <cost resourcetype="Wood">250.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\danish\royal_service.png</icon>
@@ -177257,10 +177334,10 @@
       <effect type="Data" amount="0.20" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="Tech">RGDanishMusketeers</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Musketeer</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Musketeer</target>
       </effect>
       <effect type="Data" amount="0.20" subtype="Cost" resource="Gold" relativity="BasePercent">
@@ -177269,10 +177346,10 @@
       <effect type="Data" amount="0.20" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="Tech">RGDanishSkirmishers</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Skirmisher</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Skirmisher</target>
       </effect>
       <effect type="Data" amount="0.20" subtype="Cost" resource="Gold" relativity="BasePercent">
@@ -177281,10 +177358,10 @@
       <effect type="Data" amount="0.20" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="Tech">RGDanishDragoons</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Dragoon</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Dragoon</target>
       </effect>
       <effect type="Data" amount="0.20" subtype="Cost" resource="Gold" relativity="BasePercent">
@@ -177293,10 +177370,10 @@
       <effect type="Data" amount="0.20" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="Tech">RGDanishHussars</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Hussar</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Hussar</target>
       </effect>
       <effect type="Data" amount="0.20" subtype="Cost" resource="Gold" relativity="BasePercent">
@@ -177347,52 +177424,52 @@
       <effect type="Data" amount="0.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="Tech">RGDanishHorseArtillery</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">Pikeman</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Pikeman</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">Crossbowman</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Crossbowman</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Halberdier</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Halberdier</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Grenadier</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Food" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Food" relativity="BasePercent">
         <target type="ProtoUnit">Grenadier</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Falconet</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">Falconet</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Culverin</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">Culverin</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">Mortar</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">Mortar</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Gold" relativity="BasePercent">
         <target type="ProtoUnit">xpHorseArtillery</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+      <effect type="Data" amount="1.35" subtype="Cost" resource="Wood" relativity="BasePercent">
         <target type="ProtoUnit">xpHorseArtillery</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
@@ -177793,8 +177870,8 @@
   <tech name="DEBorsen" type="Normal">
     <dbid>12022</dbid>
     <displaynameid>130724</displaynameid>
-    <cost resourcetype="Wood">100.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
+    <cost resourcetype="Wood">75.0000</cost>
+    <cost resourcetype="Gold">75.0000</cost>
     <researchpoints>10.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\danish\warehouses.png</icon>
@@ -177854,13 +177931,13 @@
     <dbid>12024</dbid>
     <displaynameid>130730</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>100.0000</researchpoints>
+    <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\danish\great_belt_tolls.png</icon>
     <rollovertextid>130731</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="700.00" subtype="ShipmentTax" relativity="Absolute">
+      <effect type="Data" amount="600.00" subtype="ShipmentTax" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -178022,6 +178099,7 @@
       <effect type="Data" amount="5.00" subtype="PopulationCapAddition" relativity="Absolute">
         <target type="ProtoUnit">AbstractFolwark</target>
       </effect>
+      <effect type="TextOutput">41940</effect>
     </effects>
   </tech>
   <tech name="DEHCREVAgrarianReforms" type="Normal">
@@ -179824,6 +179902,7 @@
     <cost resourcetype="Gold">75.0000</cost>
     <cost resourcetype="Wood">75.0000</cost>
     <researchpoints>10.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\sami\sami_of_the_sea.png</icon>
     <rollovertextid>130660</rollovertextid>
@@ -180085,6 +180164,7 @@
     <displaynameid>130819</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\inuit\inuit_sleds.png</icon>
     <rollovertextid>130820</rollovertextid>
@@ -180125,6 +180205,7 @@
     <cost resourcetype="Wood">100.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>30.0000</researchpoints>
+    <researchlimit>-1</researchlimit>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\native\inuit\inuit_resourcefulness.png</icon>
     <rollovertextid>130821</rollovertextid>
@@ -181702,7 +181783,7 @@
     <dbid>12037</dbid>
     <displaynameid>130944</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-    <cost resourcetype="Gold">300.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\art\units\natives\hc_sami_noaidi_icon.png</icon>
@@ -182818,7 +182899,7 @@
     <dbid>12197</dbid>
     <displaynameid>130423</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-    <cost resourcetype="Gold">500.0000</cost>
+    <cost resourcetype="Gold">100.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\art\units\revolution\cossacks\hc_tabor_icon.png</icon>
@@ -184118,11 +184199,11 @@
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="400.00" subtype="ResourceByKBStat" kbstat="playersShipmentCountAvg" resource="Gold" relativity="Absolute">
+      <effect type="Data" amount="250.00" subtype="ResourceByKBStat" kbstat="playersShipmentCountAvg" resource="Gold" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="400.01" subtype="ShipmentTax" relativity="Absolute">
+      <effect type="Data" amount="250.01" subtype="ShipmentTax" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -184146,15 +184227,15 @@
     <rollovertextid>130517</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="Data" amount="300.00" subtype="ShipmentTaxSpecific" resource="Gold" relativity="Absolute">
+      <effect type="Data" amount="250.00" subtype="ShipmentTaxSpecific" resource="Gold" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="300.00" subtype="ShipmentTaxSpecific" resource="Wood" relativity="Absolute">
+      <effect type="Data" amount="250.00" subtype="ShipmentTaxSpecific" resource="Wood" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="300.00" subtype="ShipmentTaxSpecific" resource="Food" relativity="Absolute">
+      <effect type="Data" amount="250.00" subtype="ShipmentTaxSpecific" resource="Food" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -184213,7 +184294,7 @@
   </tech>
   <tech name="DEEnvoyUpgradeMilitia" type="Normal">
     <dbid>12244</dbid>
-    <cost resourcetype="Gold">20.0000</cost>
+    <cost resourcetype="Gold">10.0000</cost>
     <researchpoints>5.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
@@ -184835,6 +184916,12 @@
       <effect type="TechStatus" status="active" hidetooltip="">HCStockyards</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DETigermen</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypNatMercRattanShield</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercRattanShield</target>
+      </effect>
+      <effect type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">ypNatMercRattanShield</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -185759,6 +185846,10 @@
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="deNatMercRoyalDragoon" relativity="Absolute">
         <target type="ProtoUnit">deIconNatMercHorseCarabinier</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flagname="ForceFullTechUpdate" relativity="Assign">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable" hidetooltip="">DEIndependenceFrenchBourbonAlliance</effect>
     </effects>
   </tech>
   <tech name="DEIndependencePortuguese" type="Normal">
@@ -185777,10 +185868,10 @@
       <effect type="Data" action="AutoGatherFood" amount="0.3" subtype="WorkRate" unittype="Food" relativity="Assign" hidetooltip="">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
-      <effect type="Data" action="AutoGatherWood" amount="0.2" subtype="WorkRate" unittype="Food" relativity="Assign" hidetooltip="">
+      <effect type="Data" action="AutoGatherWood" amount="0.2" subtype="WorkRate" unittype="Wood" relativity="Assign" hidetooltip="">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
-      <effect type="Data" action="AutoGatherGold" amount="0.2" subtype="WorkRate" unittype="Food" relativity="Assign" hidetooltip="">
+      <effect type="Data" action="AutoGatherGold" amount="0.2" subtype="WorkRate" unittype="Gold" relativity="Assign" hidetooltip="">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -185834,12 +185925,14 @@
       <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Bank</target>
       </effect>
-      <effect type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+      <effect type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Settler</target>
       </effect>
       <effect type="TechStatus" status="active" hidetooltip="">HCAdvancedDock</effect>
       <effect type="TechStatus" status="active" hidetooltip="">HCAdvancedTradingPost</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DEHCAdvancedEnvoy</effect>
+      <effect type="TechStatus" status="active" hidetooltip="">DEHCPioneersDutch</effect>
+      <effect type="TechStatus" status="active" hidetooltip="">HCDutchEastIndiaCompany</effect>
       <effect type="Data" amount="1.15" subtype="MaximumVelocity" relativity="BasePercent">
         <target type="ProtoUnit">AbstractWarShip</target>
       </effect>
@@ -185979,6 +186072,7 @@
       <effect type="TechStatus" status="active" hidetooltip="">DEHCPrinceElectors</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DEHCMercenaryCampsGerman</effect>
       <effect type="TechStatus" status="active" hidetooltip="">HCXPRanching</effect>
+      <effect type="TechStatus" status="active" hidetooltip="">HCIronmonger</effect>
       <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">Mercenary</target>
       </effect>
@@ -186067,6 +186161,8 @@
       </effect>
       <effect type="TechStatus" status="active">HCJanissaryCost</effect>
       <effect type="TechStatus" status="active">HCXPIrregulars</effect>
+      <effect type="TechStatus" status="active">HCMosqueConstruction</effect>
+      <effect type="TechStatus" status="active">HCBattlefieldConstruction</effect>
       <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">AbstractArtillery</target>
       </effect>
@@ -186597,6 +186693,7 @@
       <effect type="TechStatus" status="obtainable" hidetooltip="">DEIndependenceDanishColonialize</effect>
       <effect type="TechStatus" status="obtainable" hidetooltip="">DEIndependenceDanishFortressize</effect>
       <effect type="TechStatus" status="obtainable" hidetooltip="">DEIndependenceDanishIndustrialize</effect>
+      <effect type="TechStatus" status="active">HCColonialMilitia</effect>
       <effect type="CommandRemove" proto="FortFrontier">
         <target type="ProtoUnit">Explorer</target>
       </effect>
@@ -186614,6 +186711,12 @@
       </effect>
       <effect type="CommandAdd" proto="NatBlowgunAmbusher" page="6" column="6">
         <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Damage" allactions="1" relativity="BasePercent" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Damage" allactions="1" relativity="BasePercent" hidetooltip="">
+        <target type="ProtoUnit">deSPCCommandPost</target>
       </effect>
       <effect type="TechStatus" status="active" hidetooltip="">DEHCRoyalDecreeDanish</effect>
       <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="BasePercent">
@@ -186751,6 +186854,10 @@
       <effect type="Data" amount="-0.05" subtype="ArmorSpecific" newtype="Ranged" relativity="Absolute" hidetooltip="">
         <target type="ProtoUnit">deMercBosniak</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flagname="ForceFullTechUpdate" relativity="Assign">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable" hidetooltip="">DEIndependenceDanishOldenburgAlliance</effect>
     </effects>
   </tech>
   <tech name="DEIndependenceNatives" type="Normal">
@@ -187200,6 +187307,7 @@
       <effect type="TechStatus" status="active" hidetooltip="">DEHCFedPhiladelphiaConvention</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DEHCLongRifles</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DEHCHulks</effect>
+      <effect type="TechStatus" status="active" hidetooltip="">DEHCFedTammanyFestival</effect>
       <effect type="TechStatus" status="active" hidetooltip="">DERoyalDecreeUnitedStatesShadow</effect>
       <effect type="TechStatus" status="obtainable">DEChurchPennsylvaniaPound</effect>
       <effect type="TechStatus" status="obtainable">DEChurchPennsylvaniaRifles</effect>
@@ -189917,6 +190025,181 @@
       <effect type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Church</target>
       </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceFrenchBourbonAlliance" type="Normal">
+    <dbid>11952</dbid>
+    <status>UNOBTAINABLE</status>
+    <researchpoints>0.0000</researchpoints>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">DEIndependenceFrench</techstatus>
+      <typecount unit="NativeEmbassy" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+      <effect civ="Bourbon" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="ProtoUnitFlag" flagname="ForceFullTechUpdate" relativity="Assign">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceDanishOldenburgAlliance" type="Normal">
+    <dbid>11953</dbid>
+    <status>UNOBTAINABLE</status>
+    <researchpoints>0.0000</researchpoints>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">DEIndependenceDanish</techstatus>
+      <typecount unit="NativeEmbassy" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+      <effect civ="Oldenburg" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="ProtoUnitFlag" flagname="ForceFullTechUpdate" relativity="Assign">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFurTradeLakota" type="Normal">
+    <dbid>11954</dbid>
+    <displaynameid>47263</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\native\Fur_Trade_Lakota.png</icon>
+    <rollovertextid>41906</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TextOutputTechName">110130</effect>
+      <effect type="ResourceExchange" multiplier="1.00" toresource="Gold" fromresource="Food">
+      </effect>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="Bison" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="Huntable" relativity="Assign">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="deFishingHole" relativity="Assign">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="AbstractBerryBush" relativity="Assign">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="deTorpBush2" relativity="Assign">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="Herdable" relativity="Assign">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="Yield" unittype="AbstractFish" relativity="Assign">
+        <target type="ProtoUnit">AbstractFishingBoat</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCOldenburgTeam" type="Normal">
+    <dbid>11955</dbid>
+    <displaynameid>41907</displaynameid>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\danish\team_holstein_gottorp.png</icon>
+    <rollovertextid>41908</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="Culverin" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="deNatMercNorthernMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVBarricadeWagons" type="Normal">
+    <dbid>11956</dbid>
+    <displaynameid>41909</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\revolution\prussians\baden_barricades.png</icon>
+    <rollovertextid>41910</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="deREVCossackTabor" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deREVCossackTabor</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deREVCossackTabor" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="DEHCMercsCircassians" type="Normal">
+    <dbid>11957</dbid>
+    <displaynameid>130569</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\circassian\hc_circassian_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEForceLegacyIgnoreBehavior</flag>
+    <flag>DEFortressMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="deMercCircassian" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="ypFreeIndianVillager" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypSettlerIndian" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="ypFreeIndianSepoy" type="Data" amount="2.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypSepoy" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="DEREVEgyptianShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="MercMameluke" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCSufiAllies2" type="Normal">
+    <dbid>11958</dbid>
+    <displaynameid>130562</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\asians\natives\murid\hc_murid_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEIndustrialMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="25.00" subtype="FreeHomeCityUnit" unittype="deNatMercMurid" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">ypNatDisciplinedSufi</effect>
+      <effect type="TechStatus" status="active">ypNatHonoredSufi</effect>
+      <effect type="TechStatus" status="active">deIndianDeliverVillagerShadow</effect>
     </effects>
   </tech>
 </techtree>

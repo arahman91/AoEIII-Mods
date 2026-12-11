@@ -460,6 +460,7 @@
       <maxcount>1</maxcount>
       <level>40</level>
       <age>3</age>
+      <displayunitcount>1</displayunitcount>
     </card>
     <card>
       <name>HCShipFalconets1</name>
@@ -830,13 +831,6 @@
       <age>0</age>
     </card>
     <card>
-      <name>HCFullingMills</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
       <name>HCSpiceTrade</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1118,6 +1112,15 @@
       <prereqtech>-1</prereqtech>
       <age>0</age>
       <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCOldenburgTeam</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>11</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>DEHCBourbonAllies1</name>
@@ -1439,7 +1442,7 @@
         <card dbid="3387">HCXPEconomicTheory</card>
         <card dbid="3367">HCXPRanching</card>
         <card dbid="2607">HCStockyards</card>
-        <card dbid="2613">HCFullingMills</card>
+        <card dbid="12003">DEHCAgrarianReforms</card>
         <card dbid="12037">DEHCSamiAllies1</card>
         <card dbid="11200">DEHCRoyalDecreeDanish</card>
         <card dbid="10975">DEHCWoodTrickleTeam</card>
@@ -1469,7 +1472,7 @@
         <card dbid="3387">HCXPEconomicTheory</card>
         <card dbid="3367">HCXPRanching</card>
         <card dbid="2607">HCStockyards</card>
-        <card dbid="2613">HCFullingMills</card>
+        <card dbid="12003">DEHCAgrarianReforms</card>
         <card dbid="12037">DEHCSamiAllies1</card>
         <card dbid="1847">HCNativeWarriors</card>
         <card dbid="10975">DEHCWoodTrickleTeam</card>
@@ -1794,7 +1797,6 @@
       <tech x="3.6" y="5.0">HCRefrigeration</tech>
       <tech x="3.6" y="7.0">HCXPFurTrade</tech>
       <tech x="4.5" y="1.0">HCStockyards</tech>
-      <tech x="5.4" y="1.0">HCFullingMills</tech>
       <tech x="5.4" y="3.0">HCSpiceTrade</tech>
       <tech x="5.4" y="7.0">HCXPEconomicTheory</tech>
       <tech x="6.3" y="1.0">HCRumDistillery</tech>
@@ -1816,7 +1818,6 @@
       <tech x="3.6" y="5.0">HCRefrigeration</tech>
       <tech x="3.6" y="7.0">HCXPFurTrade</tech>
       <tech x="4.5" y="1.0">HCStockyards</tech>
-      <tech x="5.4" y="1.0">HCFullingMills</tech>
       <tech x="5.4" y="3.0">HCSpiceTrade</tech>
       <tech x="5.4" y="7.0">HCXPEconomicTheory</tech>
       <tech x="6.3" y="1.0">HCRumDistillery</tech>
@@ -1851,6 +1852,7 @@
       <tech x="2.8" y="1.0">HCAdmirality</tech>
       <tech x="3.5" y="1.0">DEHCTheaters</tech>
       <tech x="3.5" y="1.0">DEHCOldenburgKings</tech>
+      <tech x="3.5" y="1.0">DEHCOldenburgTeam</tech>
       <tech x="3.4" y="3.0">HCMercsHackapells</tech>
       <tech x="3.4" y="3.0">DEHCMercsRoyalHorseman</tech>
       <tech x="3.4" y="5.0">DEHCBourbonAllies1</tech>
@@ -1890,6 +1892,7 @@
       <tech x="2.8" y="1.0">HCAdmirality</tech>
       <tech x="3.5" y="1.0">DEHCTheaters</tech>
       <tech x="3.5" y="1.0">DEHCOldenburgKings</tech>
+      <tech x="3.5" y="1.0">DEHCOldenburgTeam</tech>
       <tech x="3.4" y="3.0">HCMercsHackapells</tech>
       <tech x="3.4" y="3.0">DEHCMercsRoyalHorseman</tech>
       <tech x="3.4" y="5.0">DEHCBourbonAllies1</tech>

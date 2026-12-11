@@ -10117,6 +10117,7 @@
     <train row="0" page="0" column="1">ypNatChakram</train>
     <train row="0" page="0" column="1">ypNatSohei</train>
     <train row="0" page="0" column="1">deNatQizilbash</train>
+    <train row="0" page="0" column="2">deNatMurid</train>
     <train row="0" page="0" column="1">deNatTatarArcher</train>
     <train row="0" page="0" column="1">deNatCamelRider</train>
     <train row="0" page="0" column="2">deNatTengriWolf</train>
@@ -10627,7 +10628,7 @@
     <maxhitpoints>1200.0000</maxhitpoints>
     <los>12.0000</los>
     <buildpoints>10.0000</buildpoints>
-    <buildlimit>20</buildlimit>
+    <buildlimit>40</buildlimit>
     <bounty>40.0000</bounty>
     <buildbounty>20.0000</buildbounty>
     <cost resourcetype="Wood">100.0000</cost>
@@ -16090,8 +16091,8 @@
     <obstructionradiusx>1.9900</obstructionradiusx>
     <obstructionradiusz>1.9900</obstructionradiusz>
     <formationcategory>Ranged</formationcategory>
-    <maxvelocity>8.5000</maxvelocity>
-    <maxrunvelocity>10.5000</maxrunvelocity>
+    <maxvelocity>7.5000</maxvelocity>
+    <maxrunvelocity>9.5000</maxrunvelocity>
     <movementtype>water</movementtype>
     <turnrate>6.0000</turnrate>
     <animfile>units\naval\canoe\canoe.xml</animfile>
@@ -16104,7 +16105,7 @@
     <maxhitpoints>220.0000</maxhitpoints>
     <los>22.0000</los>
     <unitaitype>Civilian</unitaitype>
-    <trainpoints>10.0000</trainpoints>
+    <trainpoints>15.0000</trainpoints>
     <buildlimit>20</buildlimit>
     <bounty>10.0000</bounty>
     <buildbounty>10.0000</buildbounty>
@@ -16160,7 +16161,7 @@
       <name>BuildingAttack</name>
       <damage>40.000000</damage>
       <damagetype>Siege</damagetype>
-      <maxrange>18.000000</maxrange>
+      <maxrange>16.000000</maxrange>
       <rof>2.000000</rof>
     </protoaction>
     <protoaction>
@@ -16175,7 +16176,7 @@
       <name>RangedAttack</name>
       <damage>16.000000</damage>
       <damagetype>Ranged</damagetype>
-      <maxrange>18.000000</maxrange>
+      <maxrange>16.000000</maxrange>
       <rof>2.000000</rof>
       <damagecap>32.000000</damagecap>
       <projectile>ArrowCanoe</projectile>
@@ -47149,7 +47150,7 @@
     <initialhitpoints>80.0000</initialhitpoints>
     <maxhitpoints>80.0000</maxhitpoints>
     <los>20.0000</los>
-    <projectileprotounit>Arrow</projectileprotounit>
+    <projectileprotounit>Ball</projectileprotounit>
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>25.0000</trainpoints>
@@ -47208,7 +47209,7 @@
     </protoaction>
     <protoaction>
       <name>DefendHandAttack</name>
-      <damage>4.000000</damage>
+      <damage>7.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
@@ -47219,11 +47220,11 @@
     </protoaction>
     <protoaction>
       <name>DefendRangedAttack</name>
-      <damage>8.000000</damage>
+      <damage>14.000000</damage>
       <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
-      <rof>1.500000</rof>
+      <rof>3.000000</rof>
       <maxheight>0.000000</maxheight>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
       <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
@@ -47233,7 +47234,7 @@
     </protoaction>
     <protoaction>
       <name>MeleeHandAttack</name>
-      <damage>4.000000</damage>
+      <damage>7.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
@@ -47244,7 +47245,7 @@
     </protoaction>
     <protoaction>
       <name>StaggerHandAttack</name>
-      <damage>4.000000</damage>
+      <damage>7.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
@@ -47255,11 +47256,11 @@
     </protoaction>
     <protoaction>
       <name>StaggerRangedAttack</name>
-      <damage>8.000000</damage>
+      <damage>14.000000</damage>
       <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
-      <rof>1.500000</rof>
+      <rof>3.000000</rof>
       <maxheight>0.000000</maxheight>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
       <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
@@ -47269,7 +47270,7 @@
     </protoaction>
     <protoaction>
       <name>VolleyHandAttack</name>
-      <damage>4.000000</damage>
+      <damage>7.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
@@ -47280,11 +47281,11 @@
     </protoaction>
     <protoaction>
       <name>VolleyRangedAttack</name>
-      <damage>8.000000</damage>
+      <damage>14.000000</damage>
       <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
-      <rof>1.500000</rof>
+      <rof>3.000000</rof>
       <maxheight>0.000000</maxheight>
       <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
       <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
@@ -52792,6 +52793,7 @@
     <train row="0" page="0" column="21">MercElmeti</train>
     <train row="0" page="0" column="11">MercFusilier</train>
     <train row="0" page="0" column="24">MercGreatCannon</train>
+    <train row="0" page="0" column="22">deMercCircassian</train>
     <train row="0" page="0" column="17">MercHackapell</train>
     <train row="0" page="0" column="17">deMercHarquebusier</train>
     <train row="0" page="0" column="16">MercHighlander</train>
@@ -53766,10 +53768,10 @@
     <dbid>1228</dbid>
     <displaynameid>46289</displaynameid>
     <editornameid>46290</editornameid>
+    <populationcapaddition>10</populationcapaddition>
     <obstructionradiusx>2.0000</obstructionradiusx>
     <obstructionradiusz>2.0000</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
-    <populationcapaddition>10</populationcapaddition>
     <movementtype>land</movementtype>
     <animfile>buildings\native_civs\tepee\tepee.xml</animfile>
     <impacttype>Wood</impacttype>
@@ -53784,7 +53786,7 @@
     <los>22.0000</los>
     <displayedrange>22.0000</displayedrange>
     <buildpoints>10.0000</buildpoints>
-    <buildlimit>40</buildlimit>
+    <buildlimit>50</buildlimit>
     <bounty>20.0000</bounty>
     <buildbounty>10.0000</buildbounty>
     <cost resourcetype="Wood">50.0000</cost>
@@ -54034,8 +54036,8 @@
     <portraiticon>resources\art\units\sx_bow_rider_portrait.png</portraiticon>
     <rollovertextid>46301</rollovertextid>
     <shortrollovertextid>46300</shortrollovertextid>
-    <initialhitpoints>230.0000</initialhitpoints>
-    <maxhitpoints>230.0000</maxhitpoints>
+    <initialhitpoints>225.0000</initialhitpoints>
+    <maxhitpoints>225.0000</maxhitpoints>
     <los>14.0000</los>
     <projectileprotounit>Arrow</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
@@ -56204,6 +56206,7 @@
     <train row="0" page="0" column="9">NatHolcanSpearman</train>
     <train row="0" page="0" column="9">deNatHolcanJavelineer</train>
     <train row="0" page="0" column="10">deNatQizilbash</train>
+    <train row="0" page="0" column="11">deNatMurid</train>
     <train row="0" page="0" column="11">deNatTatarArcher</train>
     <train row="0" page="0" column="12">deNatTengriWolf</train>
     <train row="0" page="0" column="10">NatHorseArcher</train>
@@ -60702,6 +60705,7 @@
     <unittype>Unit</unittype>
     <unittype>AbstractCavalry</unittype>
     <unittype>HCGatherPointPri3</unittype>
+    <buildingworkrate>0.8500</buildingworkrate>
     <train row="0" page="0" column="0">ypYamabushi</train>
     <train row="0" page="0" column="1">ypShinobiHorse</train>
     <train row="0" page="0" column="3">ypMorutaru</train>
@@ -63017,6 +63021,7 @@
     <train row="0" page="0" column="34">deMercZenata</train>
     <train row="0" page="0" column="35">deMercGatlingCamel</train>
     <train row="0" page="0" column="36">deMercKanuri</train>
+    <train row="0" page="0" column="40">deMercCircassian</train>
     <train row="0" page="0" column="41">deMercGrenadier</train>
     <train row="0" page="0" column="42">deMercPandour</train>
     <train row="0" page="0" column="43">deMercRoyalHorseman</train>
@@ -63468,7 +63473,7 @@
     <maxhitpoints>1400.0000</maxhitpoints>
     <los>10.0000</los>
     <buildpoints>20.0000</buildpoints>
-    <buildlimit>3</buildlimit>
+    <buildlimit>4</buildlimit>
     <bounty>100.0000</bounty>
     <buildbounty>50.0000</buildbounty>
     <cost resourcetype="Wood">200.0000</cost>
@@ -93859,7 +93864,7 @@
       <damage>385.000000</damage>
       <damagetype>Siege</damagetype>
       <minrange>4.000000</minrange>
-      <maxrange>40.000000</maxrange>
+      <maxrange>38.000000</maxrange>
       <rof>6.000000</rof>
       <damagecap>750.000000</damagecap>
       <damagebonus type="AbstractWall">1.250000</damagebonus>
@@ -95262,6 +95267,7 @@
     <train row="0" page="0" column="0">ypNatChakram</train>
     <train row="0" page="0" column="0">ypNatSohei</train>
     <train row="0" page="0" column="0">deNatQizilbash</train>
+    <train row="0" page="0" column="1">deNatMurid</train>
     <train row="0" page="0" column="0">deNatTatarArcher</train>
     <train row="0" page="0" column="1">deNatTengriWolf</train>
     <train row="0" page="0" column="1">ypNatWarElephant</train>
@@ -109345,6 +109351,7 @@
     <train row="0" page="0" column="0">ypNatChakram</train>
     <train row="0" page="0" column="0">ypNatSohei</train>
     <train row="0" page="0" column="0">deNatQizilbash</train>
+    <train row="0" page="0" column="1">deNatMurid</train>
     <train row="0" page="0" column="0">deNatTatarArcher</train>
     <train row="0" page="0" column="1">deNatTengriWolf</train>
     <train row="0" page="0" column="1">ypNatWarElephant</train>
@@ -112173,8 +112180,8 @@
     <portraiticon>resources\art\units\natives\inca\slinger_portrait.png</portraiticon>
     <rollovertextid>80107</rollovertextid>
     <shortrollovertextid>80106</shortrollovertextid>
-    <initialhitpoints>120.0000</initialhitpoints>
-    <maxhitpoints>120.0000</maxhitpoints>
+    <initialhitpoints>128.0000</initialhitpoints>
+    <maxhitpoints>128.0000</maxhitpoints>
     <los>16.0000</los>
     <autoattackrange>18.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
@@ -118975,7 +118982,6 @@
     <unittype>LogicalTypeRangedUnitsAttack</unittype>
     <unittype>LogicalTypeMinimapFilterMilitary</unittype>
     <unittype>LogicalTypePickableOutlaw</unittype>
-    <unittype>AbstractOutlaw</unittype>
     <unittype>UnitClass</unittype>
     <unittype>Military</unittype>
     <unittype>Unit</unittype>
@@ -120910,7 +120916,7 @@
     <tactics>crateinfinite.tactics</tactics>
     <protoaction>
       <name>AutoGatherFood</name>
-      <rate type="Food">2.000000</rate>
+      <rate type="Food">1.000000</rate>
     </protoaction>
   </unit>
   <unit id="1696" name="SPCBanditTent">
@@ -124100,6 +124106,7 @@
     <train row="0" page="0" column="43">deMercGallowglass</train>
     <train row="0" page="0" column="44">deMercCranequinier</train>
     <train row="0" page="0" column="45">deMercWagon</train>
+    <train row="0" page="0" column="46">deMercCircassian</train>
     <tech row="0" page="1" column="1">DETavernFolkHeroes</tech>
     <flag>HeroName2</flag>
     <flag>HideBaseName</flag>
@@ -138360,6 +138367,7 @@
     <train row="0" page="0" column="0">ypNatChakram</train>
     <train row="0" page="0" column="0">ypNatSohei</train>
     <train row="0" page="0" column="0">deNatQizilbash</train>
+    <train row="0" page="0" column="1">deNatMurid</train>
     <train row="0" page="0" column="0">deNatTatarArcher</train>
     <train row="0" page="0" column="1">deNatTengriWolf</train>
     <train row="0" page="0" column="1">ypNatWarElephant</train>
@@ -146953,6 +146961,7 @@
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>30.0000</trainpoints>
+    <buildlimit>22</buildlimit>
     <bounty>12.0000</bounty>
     <buildbounty>12.0000</buildbounty>
     <cost resourcetype="Food">60.0000</cost>
@@ -148398,7 +148407,7 @@
     <initialtactic>Melee</initialtactic>
     <bounty>7.0000</bounty>
     <buildbounty>7.0000</buildbounty>
-    <cost resourcetype="Food">75.0000</cost>
+    <cost resourcetype="Food">70.0000</cost>
     <allowedage>1</allowedage>
     <armor type="Hand" value="0.1000">
     </armor>
@@ -158452,6 +158461,7 @@
     <train row="0" page="2" column="41">deMercBrigadier</train>
     <train row="0" page="2" column="42">deMercMountedRifleman</train>
     <train row="0" page="2" column="42">deMercBosniak</train>
+    <train row="0" page="2" column="43">deMercCircassian</train>
     <train row="0" page="2" column="44">deMercCranequinier</train>
     <train row="0" page="2" column="45">deMercWagon</train>
     <train row="0" page="2" column="22">deMercGallowglass</train>
@@ -160118,14 +160128,14 @@
     </protoaction>
     <protoaction>
       <name>MeleeHandAttack</name>
-      <damage>17.000000</damage>
+      <damage>24.000000</damage>
       <damagetype>Siege</damagetype>
       <rof>1.500000</rof>
       <damageflags>GAIAEnemy</damageflags>
     </protoaction>
     <protoaction>
       <name>TrampleHandAttack</name>
-      <damage>14.666666</damage>
+      <damage>16.00000</damage>
       <damagetype>Siege</damagetype>
       <rof>2.000000</rof>
       <damagecap>45.000000</damagecap>
@@ -169866,6 +169876,7 @@
     <train row="0" page="2" column="14">MercStradiot</train>
     <train row="0" page="2" column="12">MercSwissPikeman</train>
     <train row="0" page="2" column="4">ypDacoit</train>
+    <train row="0" page="2" column="22">deMercCircassian</train>
     <train row="0" page="2" column="24">ypMercIronTroop</train>
     <train row="0" page="2" column="27">ypMercArsonist</train>
     <train row="0" page="2" column="26">ypMercJatLancer</train>
@@ -176564,6 +176575,7 @@
     <train row="0" page="0" column="0">ypNatChakram</train>
     <train row="0" page="0" column="0">ypNatSohei</train>
     <train row="0" page="0" column="0">deNatQizilbash</train>
+    <train row="0" page="0" column="1">deNatMurid</train>
     <train row="0" page="0" column="0">deNatTatarArcher</train>
     <train row="0" page="0" column="1">deNatTengriWolf</train>
     <train row="0" page="0" column="1">ypNatWarElephant</train>
@@ -177575,7 +177587,7 @@
     <displaynameid>122104</displaynameid>
     <editornameid>125148</editornameid>
     <populationcount>0</populationcount>
-    <buildlimit>15</buildlimit>
+    <buildlimit>25</buildlimit>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
     <formationcategory>Ranged</formationcategory>
@@ -178404,14 +178416,14 @@
     </protoaction>
     <protoaction>
       <name>MeleeHandAttack</name>
-      <damage>17.000000</damage>
+      <damage>24.000000</damage>
       <damagetype>Siege</damagetype>
       <rof>1.500000</rof>
       <damageflags>GAIAEnemy</damageflags>
     </protoaction>
     <protoaction>
       <name>TrampleHandAttack</name>
-      <damage>14.666666</damage>
+      <damage>16.000000</damage>
       <damagetype>Siege</damagetype>
       <rof>2.000000</rof>
       <damagecap>45.000000</damagecap>
@@ -185507,8 +185519,8 @@
     <portraiticon>resources\art\units\infantry\poruchik\poruchik_portrait.png</portraiticon>
     <rollovertextid>126508</rollovertextid>
     <shortrollovertextid>25647</shortrollovertextid>
-    <initialhitpoints>175.000</initialhitpoints>
-    <maxhitpoints>175.000</maxhitpoints>
+    <initialhitpoints>150.000</initialhitpoints>
+    <maxhitpoints>150.000</maxhitpoints>
     <los>12.0000</los>
     <unitaitype>HandCombative</unitaitype>
     <trainpoints>33.0000</trainpoints>
@@ -188058,6 +188070,192 @@
       <damagetype>Ranged</damagetype>
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
+    </protoaction>
+  </unit>
+  <unit id="2737" name="deNatMurid">
+    <dbid>3312</dbid>
+    <displaynameid>130558</displaynameid>
+    <editornameid>130559</editornameid>
+    <populationcount>0</populationcount>
+    <subciv>Sufi</subciv>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>4.2500</maxvelocity>
+    <maxrunvelocity>6.2500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\asians\natives\murid\murid.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\asians\natives\murid\murid_icon.png</icon>
+    <portraiticon>resources\art\units\asians\natives\murid\murid_portrait.png</portraiticon>
+    <rollovertextid>130561</rollovertextid>
+    <shortrollovertextid>122334</shortrollovertextid>
+    <initialhitpoints>115.0000</initialhitpoints>
+    <maxhitpoints>115.0000</maxhitpoints>
+    <los>24.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <autoattackrange>20.0000</autoattackrange>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>33.0000</trainpoints>
+    <buildlimit>15</buildlimit>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">70.0000</cost>
+    <cost resourcetype="Wood">30.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.3000">
+    </armor>
+    <veterancybonus>
+      <rank id="0">
+        <veterancymodify modifytype="RangeAbsolute">1.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.9000</veterancymodify>
+      </rank>
+      <rank id="1">
+        <veterancymodify modifytype="RangeAbsolute">2.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.8500</veterancymodify>
+      </rank>
+      <rank id="2">
+        <veterancymodify modifytype="RangeAbsolute">3.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.8000</veterancymodify>
+      </rank>
+    </veterancybonus>
+    <sharedselectionunittypes>
+      <unittype>deNatMercMurid</unittype>
+    </sharedselectionunittypes>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>LogicalTypeAffectedByVillagerUpgrades</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>AbstractRifleman</unittype>
+    <unittype>AbstractCounterSkirmisher</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>ExperienceUnit</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>riflemanaccurate.tactics</tactics>
+    <protoaction>
+      <name>Discover</name>
+      <active>0</active>
+    </protoaction>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <maxrange>6.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
     </protoaction>
   </unit>
   <unit id="2738" name="deLithuanianRider">
@@ -193074,7 +193272,7 @@
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
-      <damage>25.000000</damage>
+      <damage>30.000000</damage>
       <damagetype>Siege</damagetype>
       <maxrange>16.000000</maxrange>
       <rof>4.50000</rof>
@@ -193284,7 +193482,7 @@
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">1.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">1.7500</damagebonus>
       <damagebonus type="AbstractSkirmisher">1.50000</damagebonus>
       <damagebonus type="AbstractLightCavalry">3.000000</damagebonus>
       <damagebonus type="AbstractRangedShockInfantry">3.000000</damagebonus>
@@ -193310,7 +193508,7 @@
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">1.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">1.7500</damagebonus>
       <damagebonus type="AbstractSkirmisher">1.50000</damagebonus>
       <damagebonus type="AbstractLightCavalry">3.000000</damagebonus>
       <damagebonus type="AbstractRangedShockInfantry">3.000000</damagebonus>
@@ -193330,7 +193528,7 @@
       <minrange>2.000000</minrange>
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">1.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">1.7500</damagebonus>
       <damagebonus type="AbstractSkirmisher">1.50000</damagebonus>
       <damagebonus type="AbstractLightCavalry">3.000000</damagebonus>
       <damagebonus type="AbstractRangedShockInfantry">3.000000</damagebonus>
@@ -195760,7 +195958,7 @@
     <dbid>3393</dbid>
     <displaynameid>130654</displaynameid>
     <editornameid>130655</editornameid>
-    <populationcount>1</populationcount>
+    <populationcount>2</populationcount>
     <subciv>Sami</subciv>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
@@ -196047,7 +196245,7 @@
     </protoaction>
     <protoaction>
       <name>Build</name>
-      <rate type="Building">1.000000</rate>
+      <rate type="Building">2.000000</rate>
     </protoaction>
     <protoaction>
       <name>BuildingAttack</name>
@@ -196125,7 +196323,7 @@
     <dbid>3394</dbid>
     <displaynameid>130654</displaynameid>
     <editornameid>130825</editornameid>
-    <populationcount>1</populationcount>
+    <populationcount>2</populationcount>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
     <formationcategory>Protected</formationcategory>
@@ -196412,7 +196610,7 @@
     </protoaction>
     <protoaction>
       <name>Build</name>
-      <rate type="Building">1.000000</rate>
+      <rate type="Building">2.000000</rate>
     </protoaction>
     <protoaction>
       <name>BuildingAttack</name>
@@ -201114,7 +201312,7 @@
   </unit>
   <unit id="2966" name="deIconREVBarricadeWagon">
     <dbid>3491</dbid>
-    <icon>resources\art\units\revolution\prussians\barricade_wagon_portrait.png</icon>
+    <icon>resources\art\units\revolution\prussians\barricade_wagon_icon.png</icon>
     <portraiticon>resources\art\units\revolution\prussians\barricade_wagon_portrait.png</portraiticon>
   </unit>
   <unit id="2967" name="SnowballProjectile">
@@ -203469,8 +203667,7 @@
   </unit>
   <unit id="2995" name="deIndependenceNativeStronghold">
     <dbid>3519</dbid>
-    <editornameid>131053</editornameid>
-    <displaynameid>80144</displaynameid>
+    <displaynameid>131053</displaynameid>
     <obstructionradiusx>8.0000</obstructionradiusx>
     <obstructionradiusz>8.0000</obstructionradiusz>
     <stealthdiscoveryradius>2.0000</stealthdiscoveryradius>
@@ -203809,10 +204006,135 @@
     <icon>resources\art\units\asians\natives\conquistador\conquistador_spanish_icon.png</icon>
     <portraiticon>resources\art\units\asians\natives\conquistador\conquistador_spanish_portrait.png</portraiticon>
   </unit>
-  <unit id="3001" name="deIconNativeFishingBoat">
+  <unit id="3001" name="deMercCircassian">
     <dbid>3525</dbid>
-    <icon>resources\art\units\native_fishing_boat_icon.png</icon>
-    <portraiticon>resources\art\units\native_fishing_boat_portrait.png</portraiticon>
+    <displaynameid>130566</displaynameid>
+    <editornameid>130567</editornameid>
+    <populationcount>3</populationcount>
+    <obstructionradiusx>0.7900</obstructionradiusx>
+    <obstructionradiusz>0.7900</obstructionradiusz>
+    <formationcategory>Mobile</formationcategory>
+    <maxvelocity>6.750</maxvelocity>
+    <maxrunvelocity>8.7500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\mercenaries\circassian\circassian_cavalry_horse.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>cav</physicsinfo>
+    <icon>resources\art\units\mercenaries\circassian\circassian_icon.png</icon>
+    <portraiticon>resources\art\units\mercenaries\circassian\circassian_portrait.png</portraiticon>
+    <rollovertextid>130570</rollovertextid>
+    <shortrollovertextid>130368</shortrollovertextid>
+    <initialhitpoints>650.0000</initialhitpoints>
+    <maxhitpoints>650.0000</maxhitpoints>
+    <los>20.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>50.0000</trainpoints>
+    <bounty>30.0000</bounty>
+    <buildbounty>30.0000</buildbounty>
+    <cost resourcetype="Gold">300.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.2000">
+    </armor>
+    <armor type="Hand" value="0.1000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Mercenary</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <unittype>AbstractHeavyCavalry</unittype>
+    <unittype>AbstractGunpowderCavalry</unittype>
+    <unittype>AbstractRangedCavalry</unittype>
+    <unittype>AbstractHandCavalry</unittype>
+    <unittype>AbstractHandCavalryMerc</unittype>
+    <unittype>LogicalTypePickableMerc</unittype>
+    <unittype>FortressMercenary</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>Ranged</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>circassian.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>30.00000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <maxrange>6.000000</maxrange>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.00000</rof>
+      <damagebonus type="Mercenary">1.50000</damagebonus>
+      <damagebonus type="AbstractNativeWarrior">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>TrampleHandAttack</name>
+      <damage>20.00000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.750000</rof>
+      <damagecap>60.000000</damagecap>
+      <damagearea>3.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+      <damagebonus type="Mercenary">1.50000</damagebonus>
+      <damagebonus type="AbstractNativeWarrior">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>13.000000</maxrange>
+      <rof>2.750000</rof>
+      <damagebonus type="Mercenary">4.00000</damagebonus>
+      <damagebonus type="AbstractNativeWarrior">4.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+      <targetlock>1</targetlock>
+    </protoaction>
+    <protoaction>
+      <name>GuardianAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.00000</rof>
+    </protoaction>
+    <protoaction>
+      <name>GuardianRangedAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>13.000000</maxrange>
+      <rof>2.50000</rof>
+    </protoaction>
   </unit>
   <unit id="3002" name="deSPCGalleon">
     <dbid>3526</dbid>
@@ -203897,5 +204219,196 @@
     <flag>DoNotDieAtZeroHitpoints</flag>
     <flag>HideHitpointsIfGaia</flag>
     <flag>RMCanRotate</flag>
+  </unit>
+  <unit id="3004" name="deIconNativeFishingBoat">
+    <dbid>3528</dbid>
+    <icon>resources\art\units\native_fishing_boat_icon.png</icon>
+    <portraiticon>resources\art\units\native_fishing_boat_portrait.png</portraiticon>
+  </unit>
+  <unit id="3005" name="deNatMercMurid">
+    <dbid>3529</dbid>
+    <displaynameid>130558</displaynameid>
+    <editornameid>130559</editornameid>
+    <populationcount>0</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>4.2500</maxvelocity>
+    <maxrunvelocity>6.2500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\asians\natives\murid\murid.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\asians\natives\murid\murid_icon.png</icon>
+    <portraiticon>resources\art\units\asians\natives\murid\murid_portrait.png</portraiticon>
+    <rollovertextid>130561</rollovertextid>
+    <shortrollovertextid>122334</shortrollovertextid>
+    <initialhitpoints>115.0000</initialhitpoints>
+    <maxhitpoints>115.0000</maxhitpoints>
+    <los>24.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <autoattackrange>20.0000</autoattackrange>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>33.0000</trainpoints>
+    <buildlimit>25</buildlimit>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">70.0000</cost>
+    <cost resourcetype="Wood">30.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.3000">
+    </armor>
+    <veterancybonus>
+      <rank id="0">
+        <veterancymodify modifytype="RangeAbsolute">1.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.9000</veterancymodify>
+      </rank>
+      <rank id="1">
+        <veterancymodify modifytype="RangeAbsolute">2.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.8500</veterancymodify>
+      </rank>
+      <rank id="2">
+        <veterancymodify modifytype="RangeAbsolute">3.0000</veterancymodify>
+        <veterancymodify modifytype="ROF">0.8000</veterancymodify>
+      </rank>
+    </veterancybonus>
+    <sharedselectionunittypes>
+      <unittype>deNatMurid</unittype>
+    </sharedselectionunittypes>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>LogicalTypeAffectedByVillagerUpgrades</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>MercType1</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>AbstractRifleman</unittype>
+    <unittype>AbstractCounterSkirmisher</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>ExperienceUnit</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>riflemanaccurate.tactics</tactics>
+    <protoaction>
+      <name>Discover</name>
+      <active>0</active>
+    </protoaction>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <maxrange>6.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractLightCavalry">2.000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000</damagebonus>
+      <damagebonus type="AbstractInfantry">2.000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractLightCavalry">3.50000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">3.500000</damagebonus>
+      <damagebonus type="AbstractSkirmisher">2.5000</damagebonus>
+      <damagebonus type="AbstractHeavyInfantry">2.00000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
+    </protoaction>
   </unit>
 </proto>
